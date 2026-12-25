@@ -1,6 +1,6 @@
 # Level Up: Python Data Modeling and Model Evaluation Metrics
 
-**[View Artem Ponomarev’s certificate on LinkedIn Learning](https://www.linkedin.com/learning/certificates/65b06629f4ca798df2d2957368306010c121bffd418b2254f4e63dfea98f0505/)**
+**[Certificate PDF](CertificateOfCompletion_Level%20Up%20Python%20Data%20Modeling%20and%20Model%20Evaluation%20Metrics.pdf)** · [Verify on LinkedIn Learning](https://www.linkedin.com/learning/certificates/65b06629f4ca798df2d2957368306010c121bffd418b2254f4e63dfea98f0505/)
 
 Completed December 24, 2026 · Seth Berry · 1 hour 13 minutes · 20 videos
 

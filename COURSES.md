@@ -15,7 +15,7 @@
 
 | Course or program | Provider | Completed |
 | --- | --- | --- |
-| [Level Up: Python Data Modeling and Model Evaluation Metrics](https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/python-model-evaluation.md) | LinkedIn Learning | 2026-12-24 |
+| [Level Up: Python Data Modeling and Model Evaluation Metrics](https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Level%20Up%20Python%20Data%20Modeling%20and%20Model%20Evaluation%20Metrics.pdf) · [Worked example](https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/python-model-evaluation.md) | LinkedIn Learning | 2026-12-24 |
 | [Agentic AI Fundamentals: Architectures, Frameworks, and Applications](https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Agentic%20AI%20Fundamentals%20Architectures%20Frameworks%20and%20Applications.pdf) | LinkedIn Learning | 2025-08-31 |
 | [Building Skills with Semantic Kernel](https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Building%20Skills%20with%20Semantic%20Kernel.pdf) | LinkedIn Learning | 2025-04-28 |
 | [Building AI Agents with AutoGen](https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Building%20AI%20Agents%20with%20AutoGen.pdf) | LinkedIn Learning | 2025-04-28 |

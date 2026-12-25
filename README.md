@@ -6,7 +6,7 @@ I use this collection to document what I’ve studied in AI, data engineering, c
 
 **[Browse every course](COURSES.md)** · **[View skill assessments](ASSESSMENTS.md)** · **[Explore the six collections](#collections)**
 
-**Latest course** · [Level Up: Python Data Modeling and Model Evaluation Metrics](ai-aws-azure-google-cloud-ml-ops/python-model-evaluation.md) · December 24, 2026
+**Latest course** · [Level Up: Python Data Modeling and Model Evaluation Metrics](ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Level%20Up%20Python%20Data%20Modeling%20and%20Model%20Evaluation%20Metrics.pdf) · [Worked example](ai-aws-azure-google-cloud-ml-ops/python-model-evaluation.md) · December 24, 2026
 
 ## Selected coursework
 
