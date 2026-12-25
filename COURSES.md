@@ -2,9 +2,9 @@
 
 [Portfolio](https://github.com/artemponomarevjetski/all-computer-languages-polymath#readme) · [Skill assessments](https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ASSESSMENTS.md) · [Source folders](https://github.com/artemponomarevjetski/all-computer-languages-polymath#collections)
 
-**100 distinct completions** · 96 courses, two DataCamp tracks and two Cloud Academy learning paths. Dates follow the certificates. The two track PDFs have no printed completion date. Exam preparation counts as coursework.
+**101 distinct completions** · 97 courses, two DataCamp tracks and two Cloud Academy learning paths. Dates follow the certificates. The two track PDFs have no printed completion date. Exam preparation counts as coursework.
 
-- [AI and machine learning](#ai-and-machine-learning) (24)
+- [AI and machine learning](#ai-and-machine-learning) (25)
 - [Data engineering and analytics](#data-engineering-and-analytics) (8)
 - [Cloud infrastructure and security](#cloud-infrastructure-and-security) (16)
 - [DevOps and software delivery](#devops-and-software-delivery) (16)
@@ -15,6 +15,7 @@
 
 | Course or program | Provider | Completed |
 | --- | --- | --- |
+| [Level Up: Python Data Modeling and Model Evaluation Metrics](https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/python-model-evaluation.md) | LinkedIn Learning | 2026-12-24 |
 | [Agentic AI Fundamentals: Architectures, Frameworks, and Applications](https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Agentic%20AI%20Fundamentals%20Architectures%20Frameworks%20and%20Applications.pdf) | LinkedIn Learning | 2025-08-31 |
 | [Building Skills with Semantic Kernel](https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Building%20Skills%20with%20Semantic%20Kernel.pdf) | LinkedIn Learning | 2025-04-28 |
 | [Building AI Agents with AutoGen](https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Building%20AI%20Agents%20with%20AutoGen.pdf) | LinkedIn Learning | 2025-04-28 |

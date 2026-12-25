@@ -1,10 +1,12 @@
 # Artem Ponomarev · Learning portfolio
 
-I use this collection to document what I’ve studied in AI, data engineering, cloud infrastructure and software development. Each course title opens the original certificate. Skill assessments and practice work have their own section.
+I use this collection to document what I’ve studied in AI, data engineering, cloud infrastructure and software development. Each course entry links to its certificate or to a page with the issuer’s verification link. Skill assessments and practice work have their own section.
 
-**100 course, track and learning path completions** · 75 LinkedIn Learning courses, 23 DataCamp courses and tracks, and 2 Cloud Academy learning paths.
+**101 course, track and learning path completions** · 76 LinkedIn Learning courses, 23 DataCamp courses and tracks, and 2 Cloud Academy learning paths.
 
 **[Browse every course](COURSES.md)** · **[View skill assessments](ASSESSMENTS.md)** · **[Explore the six collections](#collections)**
+
+**Latest course** · [Level Up: Python Data Modeling and Model Evaluation Metrics](ai-aws-azure-google-cloud-ml-ops/python-model-evaluation.md) · December 24, 2026
 
 ## Selected coursework
 
@@ -31,7 +33,7 @@ Each folder retains the name of its original GitHub repository. The course index
 
 | Collection | Contents |
 | --- | --- |
-| [ai-aws-azure-google-cloud-ml-ops](ai-aws-azure-google-cloud-ml-ops/) | 56 LinkedIn Learning certificates, two Cloud Academy learning paths, cloud labs and notebooks |
+| [ai-aws-azure-google-cloud-ml-ops](ai-aws-azure-google-cloud-ml-ops/) | 57 LinkedIn Learning course records, two Cloud Academy learning paths, cloud labs and notebooks |
 | [datacamp-python-r-sql-machine-learning-certificates](datacamp-python-r-sql-machine-learning-certificates/) | 21 courses, two tracks, assessment results and percentile charts |
 | [culture-fit](culture-fit/) | 13 LinkedIn Learning certificates in leadership, communication, business and agile development |
 | [all-computer-languages-polymath](all-computer-languages-polymath/) | Nine LinkedIn Learning certificates, programming assessments and exercises |

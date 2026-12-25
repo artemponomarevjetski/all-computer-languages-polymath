@@ -2,12 +2,13 @@
 
 [Portfolio](https://github.com/artemponomarevjetski/all-computer-languages-polymath#readme) · [Course index](https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/COURSES.md) · [Skill assessments](https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ASSESSMENTS.md) · [Source folders](https://github.com/artemponomarevjetski/all-computer-languages-polymath#collections)
 
-56 LinkedIn Learning certificates, two Cloud Academy learning paths, cloud labs and notebooks.
+57 LinkedIn Learning course records, two Cloud Academy learning paths, cloud labs and notebooks.
 
 ## Course records
 
 | Title | Provider | Completed |
 | --- | --- | --- |
+| [Level Up: Python Data Modeling and Model Evaluation Metrics](python-model-evaluation.md) | LinkedIn Learning | 2026-12-24 |
 | [Agentic AI Fundamentals: Architectures, Frameworks, and Applications](CertificateOfCompletion_Agentic%20AI%20Fundamentals%20Architectures%20Frameworks%20and%20Applications.pdf) | LinkedIn Learning | 2025-08-31 |
 | [Building AI Agents with AutoGen](CertificateOfCompletion_Building%20AI%20Agents%20with%20AutoGen.pdf) | LinkedIn Learning | 2025-04-28 |
 | [Building Skills with Semantic Kernel](CertificateOfCompletion_Building%20Skills%20with%20Semantic%20Kernel.pdf) | LinkedIn Learning | 2025-04-28 |
