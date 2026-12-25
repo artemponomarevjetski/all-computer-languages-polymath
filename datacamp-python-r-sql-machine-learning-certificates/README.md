@@ -56,3 +56,12 @@ The two Data Scientist with Python PDFs show the same track credential, number 1
 - [Statistics fundamentals with Python](statistics-fundamentals-with-python.png) · PNG
 - [Statistics fundamentals with R](statistics-fundamentals-with-R.png) · PNG
 - [Understanding and interpreting data](understanding-and-Interpreting-data.png) · PNG
+
+## Earlier assessment results
+
+- [Understanding and Interpreting Data](understanding-and-interpreting-data-99th-2020-08-23.png) · 99th percentile · 2020-08-23
+- [Data Analysis in SQL (PostgreSQL)](data-analysis-in-sql-postgresql-98th-2020-08-15.png) · 98th percentile · 2020-08-15
+- [Data Visualization with Python](data-visualization-with-python-98th-2020-07-28.png) · 98th percentile · 2020-07-28
+- [Importing & Cleaning Data with Python](importing-and-cleaning-data-with-python-98th-2020-07-11.png) · 98th percentile · 2020-07-11
+- [Statistics Fundamentals with Python](statistics-fundamentals-with-python-99th-2020-07-03.png) · 99th percentile · 2020-07-03
+- [R Programming](r-programming-99th-2020-05-28.png) · 99th percentile · 2020-05-28

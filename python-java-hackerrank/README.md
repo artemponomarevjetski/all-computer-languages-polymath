@@ -18,6 +18,7 @@ Three HackerRank skill certificates, a mock test score, badges and Python practi
 
 ## Badges and screenshots
 
+- [SQL silver (3 stars) and Java bronze (1 star)](badges-sql-silver-java-bronze-2020-10-17.png) · 2020-10-17
 - [Badges 1](badges1.png) · PNG
 - [Badges](badges.png) · PNG
 - [Problem solving certificate](problem-solving-cert.png) · PNG
