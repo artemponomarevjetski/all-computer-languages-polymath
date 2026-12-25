@@ -24,6 +24,13 @@ Three HackerRank skill certificates, a mock test score, badges and Python practi
 - [Problem solving certificate](problem-solving-cert.png) · PNG
 - [Verified skills certificate](verified-skills-cert.png) · PNG
 
+## Archived LinkedIn previews
+
+These screenshots from my original LinkedIn posts show the HackerRank badges as they appeared on LinkedIn. I captured them on December 25, 2026. The original HackerRank verification pages are unavailable.
+
+- [Problem Solving · 3 stars](linkedin-preview-problem-solving-3-stars.jpg) · [Original post](https://www.linkedin.com/posts/art-ponomarev-ai_just-earned-the-silver-badge-for-problem-share-6959345159981461504-3Hi8/)
+- [Problem Solving · 4 stars](linkedin-preview-problem-solving-4-stars.jpg) · [Original post](https://www.linkedin.com/posts/art-ponomarev-ai_just-earned-my-4th-star-on-the-problem-solving-share-7025656749562990592-Avyw/)
+
 ## Practice files
 
 - [hackerrank-test-1.py](hackerrank-test-1.py) · PY
