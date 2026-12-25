@@ -1,0 +1,1050 @@
+{
+  "owner": "Artem Ponomarev",
+  "courses": [
+    {
+      "title": "Agentic AI Fundamentals: Architectures, Frameworks, and Applications",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2025-08-31",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Agentic AI Fundamentals Architectures Frameworks and Applications.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Agentic%20AI%20Fundamentals%20Architectures%20Frameworks%20and%20Applications.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Building Skills with Semantic Kernel",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2025-04-28",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Building Skills with Semantic Kernel.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Building%20Skills%20with%20Semantic%20Kernel.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Building AI Agents with AutoGen",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2025-04-28",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Building AI Agents with AutoGen.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Building%20AI%20Agents%20with%20AutoGen.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Neural Networks and Convolutional Neural Networks Essential Training",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2025-04-27",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Neural Networks and Convolutional Neural Networks Essential Training.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Neural%20Networks%20and%20Convolutional%20Neural%20Networks%20Essential%20Training.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Hands-On Generative AI with Multi-Agent LangChain: Building Real-World Applications",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2025-04-27",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_HandsOn Generative AI with MultiAgent LangChain Building RealWorld Applications.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_HandsOn%20Generative%20AI%20with%20MultiAgent%20LangChain%20Building%20RealWorld%20Applications.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Confident Communication for Introverts",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2025-04-19",
+      "path": "culture-fit/CertificateOfCompletion_Confident Communication for Introverts.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/culture-fit/CertificateOfCompletion_Confident%20Communication%20for%20Introverts.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Climate Adaptation and the Cost of Inaction",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2025-04-13",
+      "path": "culture-fit/CertificateOfCompletion_Climate Adaptation and the Cost of Inaction.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/culture-fit/CertificateOfCompletion_Climate%20Adaptation%20and%20the%20Cost%20of%20Inaction.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Programming Foundations: SDKs",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2025-02-18",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Programming Foundations SDKs.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Programming%20Foundations%20SDKs.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Communication Foundations",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2025-01-27",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Communication Foundations.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Communication%20Foundations.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Communication Skills for Modern Management",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2025-01-06",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Communication Skills for Modern Management.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Communication%20Skills%20for%20Modern%20Management.pdf",
+      "also_in": []
+    },
+    {
+      "title": "DevOps for Managers",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "DevOps and software delivery",
+      "completed": "2024-09-04",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_DevOps for Managers.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_DevOps%20for%20Managers.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Designing a Presentation (2021)",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2024-05-15",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Designing a Presentation 2021.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Designing%20a%20Presentation%202021.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Communication Foundations (2018)",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2024-03-29",
+      "path": "culture-fit/CertificateOfCompletion_Communication Foundations 2018.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/culture-fit/CertificateOfCompletion_Communication%20Foundations%202018.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Learning Cloud Computing: Serverless Computing",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Cloud infrastructure and security",
+      "completed": "2024-02-21",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning Cloud Computing Serverless Computing.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning%20Cloud%20Computing%20Serverless%20Computing.pdf",
+      "also_in": []
+    },
+    {
+      "title": "TensorFlow: Neural Networks and Working with Tables",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2024-01-16",
+      "path": "all-computer-languages-polymath/CertificateOfCompletion_TensorFlow Neural Networks and Working with Tables.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/all-computer-languages-polymath/CertificateOfCompletion_TensorFlow%20Neural%20Networks%20and%20Working%20with%20Tables.pdf",
+      "also_in": []
+    },
+    {
+      "title": "AI Show: Easier, Faster Training for your Hugging Face Models",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2024-01-05",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_AI Show Easier Faster Training for your Hugging Face Models.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_AI%20Show%20Easier%20Faster%20Training%20for%20your%20Hugging%20Face%20Models.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Learning JIRA Service Desk",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "DevOps and software delivery",
+      "completed": "2023-12-27",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning JIRA Service Desk.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning%20JIRA%20Service%20Desk.pdf",
+      "also_in": []
+    },
+    {
+      "title": "A Marketer's Guide to Appealing to Younger Generations",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2023-12-10",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_A Marketers Guide to Appealing to Younger Generations.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_A%20Marketers%20Guide%20to%20Appealing%20to%20Younger%20Generations.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Stealth Penetration Testing with Advanced Enumeration",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Cloud infrastructure and security",
+      "completed": "2023-11-24",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Stealth Penetration Testing with Advanced Enumeration.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Stealth%20Penetration%20Testing%20with%20Advanced%20Enumeration.pdf",
+      "also_in": []
+    },
+    {
+      "title": "GPT-4 Foundations: Building AI-Powered Apps",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2023-10-01",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_GPT4 Foundations Building AIPowered Apps.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_GPT4%20Foundations%20Building%20AIPowered%20Apps.pdf",
+      "also_in": []
+    },
+    {
+      "title": "GPT-4: The New GPT Release and What You Need to Know",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2023-08-17",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_GPT4 The New GPT Release and What You Need to Know.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_GPT4%20The%20New%20GPT%20Release%20and%20What%20You%20Need%20to%20Know.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Succeeding as a First-Time Tech Manager",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2023-08-10",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Succeeding as a FirstTime Tech Manager.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Succeeding%20as%20a%20FirstTime%20Tech%20Manager.pdf",
+      "also_in": [
+        "culture-fit/CertificateOfCompletion_Succeeding as a FirstTime Tech Manager.pdf"
+      ]
+    },
+    {
+      "title": "Learning Zoho CRM",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2023-08-05",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning Zoho CRM.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning%20Zoho%20CRM.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Foundations of Raising Capital",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2023-07-29",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Foundations of Raising Capital.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Foundations%20of%20Raising%20Capital.pdf",
+      "also_in": [
+        "culture-fit/CertificateOfCompletion_Foundations of Raising Capital.pdf"
+      ]
+    },
+    {
+      "title": "AWS Certified Cloud Practitioner (CLF-C01) Cert Prep: 1 Cloud Concepts",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Cloud infrastructure and security",
+      "completed": "2023-07-17",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_AWS Certified Cloud Practitioner CLFC01 Cert Prep 1 Cloud Concepts.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_AWS%20Certified%20Cloud%20Practitioner%20CLFC01%20Cert%20Prep%201%20Cloud%20Concepts.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Learning SFTP",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Cloud infrastructure and security",
+      "completed": "2023-07-10",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning SFTP.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning%20SFTP.pdf",
+      "also_in": []
+    },
+    {
+      "title": "PyTorch Essential Training: Deep Learning",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2023-06-18",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_PyTorch Essential Training Deep Learning.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_PyTorch%20Essential%20Training%20Deep%20Learning.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Data Science Foundations: Knowledge Graphs",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Data engineering and analytics",
+      "completed": "2023-06-01",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Data Science Foundations Knowledge Graphs.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Data%20Science%20Foundations%20Knowledge%20Graphs.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Introduction to Prompt Engineering for Generative AI",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2023-05-26",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Introduction to Prompt Engineering for Generative AI.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Introduction%20to%20Prompt%20Engineering%20for%20Generative%20AI.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Succeeding in DevOps",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "DevOps and software delivery",
+      "completed": "2023-05-09",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Succeeding in DevOps.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Succeeding%20in%20DevOps.pdf",
+      "also_in": []
+    },
+    {
+      "title": "DevOps Antipatterns",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "DevOps and software delivery",
+      "completed": "2023-04-26",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_DevOps Antipatterns.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_DevOps%20Antipatterns.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Brad Feld on Raising Capital",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2023-04-20",
+      "path": "culture-fit/CertificateOfCompletion_Brad Feld on Raising Capital.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/culture-fit/CertificateOfCompletion_Brad%20Feld%20on%20Raising%20Capital.pdf",
+      "also_in": []
+    },
+    {
+      "title": "DevOps Foundations: Continuous Delivery/Continuous Integration",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "DevOps and software delivery",
+      "completed": "2023-04-03",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_DevOps Foundations Continuous DeliveryContinuous Integration.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_DevOps%20Foundations%20Continuous%20DeliveryContinuous%20Integration.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Next Generation AI: An Intro to GPT-3",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2023-04-02",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Next Generation AI An Intro to GPT3.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Next%20Generation%20AI%20An%20Intro%20to%20GPT3.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Managing Python Projects",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2023-03-21",
+      "path": "all-computer-languages-polymath/CertificateOfCompletion_Managing Python Projects.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/all-computer-languages-polymath/CertificateOfCompletion_Managing%20Python%20Projects.pdf",
+      "also_in": [
+        "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Managing Python Projects.pdf"
+      ]
+    },
+    {
+      "title": "Advanced C Programming: Integrating C and Assembly Language",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2023-03-08",
+      "path": "all-computer-languages-polymath/CertificateOfCompletion_Advanced C Programming Integrating C and Assembly Language.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/all-computer-languages-polymath/CertificateOfCompletion_Advanced%20C%20Programming%20Integrating%20C%20and%20Assembly%20Language.pdf",
+      "also_in": []
+    },
+    {
+      "title": "AWS for Developers: Identity Access Management (IAM)",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Cloud infrastructure and security",
+      "completed": "2023-02-28",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_AWS for Developers Identity Access Management IAM.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_AWS%20for%20Developers%20Identity%20Access%20Management%20IAM.pdf",
+      "also_in": []
+    },
+    {
+      "title": "The 45-Minute Business Plan",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2023-02-21",
+      "path": "culture-fit/CertificateOfCompletion_The 45Minute Business Plan.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/culture-fit/CertificateOfCompletion_The%2045Minute%20Business%20Plan.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Build and Deploy Containerized Apps with GitHub Actions",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "DevOps and software delivery",
+      "completed": "2023-02-19",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Build and Deploy Containerized Apps with GitHub Actions.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Build%20and%20Deploy%20Containerized%20Apps%20with%20GitHub%20Actions.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Learning Industrial Automation",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2023-02-15",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning Industrial Automation.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning%20Industrial%20Automation.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Learning VPN",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Cloud infrastructure and security",
+      "completed": "2023-02-03",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning VPN.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning%20VPN.pdf",
+      "also_in": []
+    },
+    {
+      "title": "DevOps Foundations",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "DevOps and software delivery",
+      "completed": "2023-01-15",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_DevOps Foundations.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_DevOps%20Foundations.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Startup Stories: Database Programmer Outsources His Skills",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2023-01-03",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Startup Stories Database Programmer Outsources His Skills.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Startup%20Stories%20Database%20Programmer%20Outsources%20His%20Skills.pdf",
+      "also_in": []
+    },
+    {
+      "title": "AWS CLI: Tips and Tricks",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Cloud infrastructure and security",
+      "completed": "2022-12-22",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_AWS CLI Tips and Tricks.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_AWS%20CLI%20Tips%20and%20Tricks.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Building Tools with Python",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2022-11-30",
+      "path": "all-computer-languages-polymath/CertificateOfCompletion_Building Tools with Python.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/all-computer-languages-polymath/CertificateOfCompletion_Building%20Tools%20with%20Python.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Amazon EC2 Fundamentals",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Cloud infrastructure and security",
+      "completed": "2022-11-11",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Amazon EC2 Fundamentals.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Amazon%20EC2%20Fundamentals.pdf",
+      "also_in": []
+    },
+    {
+      "title": "MySQL Installation and Configuration",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Data engineering and analytics",
+      "completed": "2022-11-02",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_MySQL Installation and Configuration.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_MySQL%20Installation%20and%20Configuration.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Continuous Integration: Tools",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "DevOps and software delivery",
+      "completed": "2022-10-25",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Continuous Integration Tools.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Continuous%20Integration%20Tools.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Swift Code Challenges",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2022-10-17",
+      "path": "all-computer-languages-polymath/CertificateOfCompletion_Swift Code Challenges.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/all-computer-languages-polymath/CertificateOfCompletion_Swift%20Code%20Challenges.pdf",
+      "also_in": []
+    },
+    {
+      "title": "AWS for Developers: Amazon Corretto and Java",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Cloud infrastructure and security",
+      "completed": "2022-10-07",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_AWS for Developers Amazon Corretto and Java.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_AWS%20for%20Developers%20Amazon%20Corretto%20and%20Java.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Docker Essential Training: 4 Storage and Volumes",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "DevOps and software delivery",
+      "completed": "2022-09-23",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Docker Essential Training 4 Storage and Volumes.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Docker%20Essential%20Training%204%20Storage%20and%20Volumes.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Getting Started with ECS",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Cloud infrastructure and security",
+      "completed": "2022-09-18",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Getting Started with ECS.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Getting%20Started%20with%20ECS.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Learning AWS Single Sign On",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Cloud infrastructure and security",
+      "completed": "2022-09-12",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning AWS Single Sign On.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning%20AWS%20Single%20Sign%20On.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Planning and Releasing Software with Jira",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "DevOps and software delivery",
+      "completed": "2022-08-31",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Planning and Releasing Software with Jira.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Planning%20and%20Releasing%20Software%20with%20Jira.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Python Code Challenges",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2022-08-18",
+      "path": "all-computer-languages-polymath/CertificateOfCompletion_Python Code Challenges .pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/all-computer-languages-polymath/CertificateOfCompletion_Python%20Code%20Challenges%20.pdf",
+      "also_in": [
+        "python-certificates/CertificateOfCompletion_Python Code Challenges .pdf"
+      ]
+    },
+    {
+      "title": "Learning Jenkins",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "DevOps and software delivery",
+      "completed": "2022-08-16",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning Jenkins.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning%20Jenkins.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Learning GitLab",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "DevOps and software delivery",
+      "completed": "2022-07-28",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning GitLab.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning%20GitLab.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Python Object-Oriented Programming",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2022-07-27",
+      "path": "all-computer-languages-polymath/CertificateOfCompletion_Python ObjectOriented Programming.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/all-computer-languages-polymath/CertificateOfCompletion_Python%20ObjectOriented%20Programming.pdf",
+      "also_in": [
+        "python-certificates/CertificateOfCompletion_Python ObjectOriented Programming.pdf"
+      ]
+    },
+    {
+      "title": "AWS Certified Solutions Architect – Professional (SAP-C01) Cert Prep: 4 Cost Control",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Cloud infrastructure and security",
+      "completed": "2022-07-13",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_AWS Certified Solutions Architect  Professional SAPC01 Cert Prep 4 Cost Control.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_AWS%20Certified%20Solutions%20Architect%20%20Professional%20SAPC01%20Cert%20Prep%204%20Cost%20Control.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Tech Career Skills: Moving from Developer to Engineering Manager",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2022-07-05",
+      "path": "culture-fit/CertificateOfCompletion_Tech Career Skills Moving from Developer to Engineering Manager.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/culture-fit/CertificateOfCompletion_Tech%20Career%20Skills%20Moving%20from%20Developer%20to%20Engineering%20Manager.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Succeeding in a New Job",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2022-06-27",
+      "path": "culture-fit/CertificateOfCompletion_Succeeding in a New Job.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/culture-fit/CertificateOfCompletion_Succeeding%20in%20a%20New%20Job.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Agile Software Development",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "DevOps and software delivery",
+      "completed": "2022-06-26",
+      "path": "culture-fit/CertificateOfCompletion_Agile Software Development.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/culture-fit/CertificateOfCompletion_Agile%20Software%20Development.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Get Ready for Your Coding Interview",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2022-06-08",
+      "path": "all-computer-languages-polymath/CertificateOfCompletion_Get Ready for Your Coding Interview.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/all-computer-languages-polymath/CertificateOfCompletion_Get%20Ready%20for%20Your%20Coding%20Interview.pdf",
+      "also_in": [
+        "python-certificates/CertificateOfCompletion_Get Ready for Your Coding Interview.pdf"
+      ]
+    },
+    {
+      "title": "Python Data Structures: Trees",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2022-05-31",
+      "path": "all-computer-languages-polymath/CertificateOfCompletion_Python Data Structures  Trees.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/all-computer-languages-polymath/CertificateOfCompletion_Python%20Data%20Structures%20%20Trees.pdf",
+      "also_in": [
+        "python-certificates/CertificateOfCompletion_Python Data Structures  Trees.pdf"
+      ]
+    },
+    {
+      "title": "Source Code Control in .NET with Git Using SourceTree",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "DevOps and software delivery",
+      "completed": "2022-03-26",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Source Code Control in .NET with Git Using SourceTree.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Source%20Code%20Control%20in%20.NET%20with%20Git%20Using%20SourceTree.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Learning FPGA Development",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2022-01-02",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning FPGA Development.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning%20FPGA%20Development.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Microsoft Power Automate Essential Training",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2021-10-30",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Microsoft Power Automate Essential Training.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Microsoft%20Power%20Automate%20Essential%20Training.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Learning NuGet",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2021-04-01",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning NuGet.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Learning%20NuGet.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Cloud Computing for Everyone",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "Cloud infrastructure and security",
+      "completed": "2021-03-15",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/cloud-computing-for-everyone.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/cloud-computing-for-everyone.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Azure DevOps: Continuous Delivery with YAML Pipelines",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "DevOps and software delivery",
+      "completed": "2021-03-14",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Azure DevOps Continuous Delivery with YAML Pipelines.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Azure%20DevOps%20Continuous%20Delivery%20with%20YAML%20Pipelines.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Visual Studio Tools for Azure DevOps",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "DevOps and software delivery",
+      "completed": "2021-03-10",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Visual Studio Tools for Azure DevOps.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Visual%20Studio%20Tools%20for%20Azure%20DevOps.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Visual Studio Essential Training: 01 Exploring the Visual Studio Ecosystem",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2021-03-10",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Visual Studio Essential Training 01 Exploring the Visual Studio Ecosystem.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Visual%20Studio%20Essential%20Training%2001%20Exploring%20the%20Visual%20Studio%20Ecosystem.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Negotiating Your Job Offer",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2021-02-28",
+      "path": "culture-fit/CertificateOfCompletion_Negotiating Your Job Offer.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/culture-fit/CertificateOfCompletion_Negotiating%20Your%20Job%20Offer.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Leading a Customer-Centric Culture",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2021-02-24",
+      "path": "culture-fit/CertificateOfCompletion_Leading a CustomerCentric Culture.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/culture-fit/CertificateOfCompletion_Leading%20a%20CustomerCentric%20Culture.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Microsoft Azure Security Technologies (AZ-500) Cert Prep: 3 Manage Security Operations",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Cloud infrastructure and security",
+      "completed": "2021-02-17",
+      "path": "ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Microsoft Azure Security Technologies AZ500 Cert Prep 3 Manage Security Operations.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/CertificateOfCompletion_Microsoft%20Azure%20Security%20Technologies%20AZ500%20Cert%20Prep%203%20Manage%20Security%20Operations.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Betty Liu on Career Success",
+      "provider": "LinkedIn Learning",
+      "kind": "Course",
+      "topic": "Leadership and communication",
+      "completed": "2021-02-13",
+      "path": "culture-fit/CertificateOfCompletion_Betty Liu on Career Success.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/culture-fit/CertificateOfCompletion_Betty%20Liu%20on%20Career%20Success.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Object-Oriented Programming in Python",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2021-02-02",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/object-oriented-programming-in-python.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/object-oriented-programming-in-python.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Using SQL in Azure Databricks to Answer Business Questions",
+      "provider": "Cloud Academy",
+      "kind": "Learning path",
+      "topic": "Data engineering and analytics",
+      "completed": "2021-01-10",
+      "path": "ai-aws-azure-google-cloud-ml-ops/using-sql-in-azure-databricks-to-answer-business-questions.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/using-sql-in-azure-databricks-to-answer-business-questions.pdf",
+      "also_in": []
+    },
+    {
+      "title": "AZ-900 Exam Preparation: Microsoft Azure Fundamentals",
+      "provider": "Cloud Academy",
+      "kind": "Learning path",
+      "topic": "Cloud infrastructure and security",
+      "completed": "2020-12-27",
+      "path": "ai-aws-azure-google-cloud-ml-ops/az-900-exam-preparation-microsoft-azure-fundamentals.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/ai-aws-azure-google-cloud-ml-ops/az-900-exam-preparation-microsoft-azure-fundamentals.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Data Engineering for Everyone",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "Data engineering and analytics",
+      "completed": "2020-11-26",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/data-engineering-for-everyone.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/data-engineering-for-everyone.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Unit Testing for Data Science in Python",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2020-10-21",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Unit Testing for Data Science in Python - Statement of - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Unit%20Testing%20for%20Data%20Science%20in%20Python%20-%20Statement%20of%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Introduction to Deep Learning with PyTorch",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2020-09-14",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Introduction to Deep Learning with PyTorch - Statement of - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Introduction%20to%20Deep%20Learning%20with%20PyTorch%20-%20Statement%20of%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Cleaning Data with PySpark",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "Data engineering and analytics",
+      "completed": "2020-09-07",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Cleaning Data with PySpark - Statement of Accomplishment - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Cleaning%20Data%20with%20PySpark%20-%20Statement%20of%20Accomplishment%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Biomedical Image Analysis in Python",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2020-09-03",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Biomedical Image Analysis in Python - Statement of - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Biomedical%20Image%20Analysis%20in%20Python%20-%20Statement%20of%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Interactive Data Visualization with Bokeh",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "Data engineering and analytics",
+      "completed": "2020-06-08",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Interactive Data Visualization with Bokeh - Statement of - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Interactive%20Data%20Visualization%20with%20Bokeh%20-%20Statement%20of%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Winning a Kaggle Competition in Python",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2020-06-01",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Winning a Kaggle Competition in Python - Statement of - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Winning%20a%20Kaggle%20Competition%20in%20Python%20-%20Statement%20of%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Image Processing with Keras in Python",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2020-06-01",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Image Processing with Keras in Python - Statement of - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Image%20Processing%20with%20Keras%20in%20Python%20-%20Statement%20of%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Hyperparameter Tuning in Python",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2020-05-31",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Hyperparameter Tuning in Python - Statement of - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Hyperparameter%20Tuning%20in%20Python%20-%20Statement%20of%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Image Processing in Python",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2020-05-29",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Image Processing in Python - Statement of Accomplishment - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Image%20Processing%20in%20Python%20-%20Statement%20of%20Accomplishment%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Introduction to AWS Boto in Python",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "Cloud infrastructure and security",
+      "completed": "2020-05-26",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Introduction to AWS Boto in Python - Statement of - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Introduction%20to%20AWS%20Boto%20in%20Python%20-%20Statement%20of%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Advanced Deep Learning with Keras",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2020-05-18",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Advanced Deep Learning with Keras - Statement of - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Advanced%20Deep%20Learning%20with%20Keras%20-%20Statement%20of%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Introduction to Deep Learning with Keras",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2020-05-15",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Introduction to Deep Learning with Keras - Statement of - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Introduction%20to%20Deep%20Learning%20with%20Keras%20-%20Statement%20of%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Introduction to Deep Learning in Python",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2020-05-13",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Introduction to Deep Learning in Python - Statement of - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Introduction%20to%20Deep%20Learning%20in%20Python%20-%20Statement%20of%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Feature Engineering for NLP in Python",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2020-05-11",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Feature Engineering for NLP in Python - Statement of - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Feature%20Engineering%20for%20NLP%20in%20Python%20-%20Statement%20of%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Introduction to Scala",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2020-05-06",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Introduction to Scala - Statement of Accomplishment - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Introduction%20to%20Scala%20-%20Statement%20of%20Accomplishment%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Parallel Programming with Dask in Python",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "Programming and tools",
+      "completed": "2020-05-02",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Parallel Programming with Dask in Python - Statement of - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Parallel%20Programming%20with%20Dask%20in%20Python%20-%20Statement%20of%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "pandas Foundations",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "Data engineering and analytics",
+      "completed": "2020-02-27",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/pandas Foundations - Statement of Accomplishment - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/pandas%20Foundations%20-%20Statement%20of%20Accomplishment%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Supervised Learning with scikit-learn",
+      "provider": "DataCamp",
+      "kind": "Course",
+      "topic": "AI and machine learning",
+      "completed": "2020-02-03",
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Supervised Learning with scikit-learn - Statement of - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Supervised%20Learning%20with%20scikit-learn%20-%20Statement%20of%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Machine Learning Scientist with Python Track",
+      "provider": "DataCamp",
+      "kind": "Track",
+      "topic": "AI and machine learning",
+      "completed": null,
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Machine Learning Scientist - Statement of Accomplishment - DataCamp.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Machine%20Learning%20Scientist%20-%20Statement%20of%20Accomplishment%20-%20DataCamp.pdf",
+      "also_in": []
+    },
+    {
+      "title": "Data Scientist with Python Track",
+      "provider": "DataCamp",
+      "kind": "Track",
+      "topic": "Data engineering and analytics",
+      "completed": null,
+      "path": "datacamp-python-r-sql-machine-learning-certificates/Data Scientist with Python Track.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/datacamp-python-r-sql-machine-learning-certificates/Data%20Scientist%20with%20Python%20Track.pdf",
+      "also_in": [
+        "datacamp-python-r-sql-machine-learning-certificates/Data Scientist - Statement of Accomplishment - DataCamp.pdf"
+      ]
+    }
+  ],
+  "skill_certificates": [
+    {
+      "title": "SQL (Basic)",
+      "provider": "HackerRank",
+      "kind": "Skill assessment",
+      "issued": "2022-06-16",
+      "path": "python-java-hackerrank/SQLHackerRank.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/python-java-hackerrank/SQLHackerRank.pdf",
+      "verification": "https://www.hackerrank.com/certificates/c7327b7f78f7"
+    },
+    {
+      "title": "Python (Basic)",
+      "provider": "HackerRank",
+      "kind": "Skill assessment",
+      "issued": "2020-09-21",
+      "path": "python-java-hackerrank/hackerrank-python-basic-certificate.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/python-java-hackerrank/hackerrank-python-basic-certificate.pdf",
+      "verification": "https://www.hackerrank.com/certificates/620a5c719393"
+    },
+    {
+      "title": "Problem Solving (Basic)",
+      "provider": "HackerRank",
+      "kind": "Skill assessment",
+      "issued": "2020-09-20",
+      "path": "python-java-hackerrank/hackerrank-problem-solving-certificate.pdf",
+      "url": "https://github.com/artemponomarevjetski/all-computer-languages-polymath/blob/main/python-java-hackerrank/hackerrank-problem-solving-certificate.pdf",
+      "verification": "https://www.hackerrank.com/certificates/470a98acb860"
+    }
+  ]
+}

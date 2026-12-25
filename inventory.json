@@ -1,0 +1,1463 @@
+{
+  "description": "Original files retained in six collections. Each path is relative to its folder. The mock test score excerpt and new navigation pages are separate from the original files.",
+  "collections": [
+    {
+      "folder": "ai-aws-azure-google-cloud-ml-ops",
+      "original_repository": "artemponomarevjetski/ai-aws-azure-google-cloud-ml-ops",
+      "branch": "main",
+      "commit": "ce4a0edc0a522e3aee26d789aa3043621f6e2716",
+      "files": [
+        {
+          "original_path": ".gitignore",
+          "path": "original-gitignore.txt",
+          "git_blob": "86cdae69f76ea9791125d5e20dac784ba1f9b704",
+          "bytes": 224
+        },
+        {
+          "original_path": "AWS Basic EC2 Challenge.png",
+          "path": "AWS Basic EC2 Challenge.png",
+          "git_blob": "bd40382eecc93721571489bc68c156b76cedeb04",
+          "bytes": 293354
+        },
+        {
+          "original_path": "AWS CodePipeline.png",
+          "path": "AWS CodePipeline.png",
+          "git_blob": "95ad8442c0a0210a337ad07d28d0b25d97d3552c",
+          "bytes": 257997
+        },
+        {
+          "original_path": "AWS Identity and Access Management (IAM).png",
+          "path": "AWS Identity and Access Management (IAM).png",
+          "git_blob": "ec3d56784041599098dd094b29e74596274b2b34",
+          "bytes": 429481
+        },
+        {
+          "original_path": "AWStraining.pdf",
+          "path": "AWStraining.pdf",
+          "git_blob": "a5b20abdd095a9cb7621978798a8e41cab2a6223",
+          "bytes": 3574196
+        },
+        {
+          "original_path": "AWStraining.pptx",
+          "path": "AWStraining.pptx",
+          "git_blob": "cedb59611e956fac3e026995d23ef2b36b874062",
+          "bytes": 3937455
+        },
+        {
+          "original_path": "Amazon Virtual Private Cloud (Amazon VPC) Playground.png",
+          "path": "Amazon Virtual Private Cloud (Amazon VPC) Playground.png",
+          "git_blob": "c51000464c81f2af101384b14217ac10d3bb0b46",
+          "bytes": 333993
+        },
+        {
+          "original_path": "CertificateOfCompletion_A Marketers Guide to Appealing to Younger Generations.pdf",
+          "path": "CertificateOfCompletion_A Marketers Guide to Appealing to Younger Generations.pdf",
+          "git_blob": "a893de24adee02cf3d8ff9574ddb179dd5f84925",
+          "bytes": 75640
+        },
+        {
+          "original_path": "CertificateOfCompletion_AI Show Easier Faster Training for your Hugging Face Models.pdf",
+          "path": "CertificateOfCompletion_AI Show Easier Faster Training for your Hugging Face Models.pdf",
+          "git_blob": "832251bf86b7b6f43c044c2b047e603ca10d92d8",
+          "bytes": 69316
+        },
+        {
+          "original_path": "CertificateOfCompletion_AWS CLI Tips and Tricks.pdf",
+          "path": "CertificateOfCompletion_AWS CLI Tips and Tricks.pdf",
+          "git_blob": "eaf93fd9e4d86d61dc55af17735f7853bc6a5444",
+          "bytes": 221749
+        },
+        {
+          "original_path": "CertificateOfCompletion_AWS Certified Cloud Practitioner CLFC01 Cert Prep 1 Cloud Concepts.pdf",
+          "path": "CertificateOfCompletion_AWS Certified Cloud Practitioner CLFC01 Cert Prep 1 Cloud Concepts.pdf",
+          "git_blob": "2394ad1d22903c77d32bd093c82c9a114d2b880d",
+          "bytes": 75155
+        },
+        {
+          "original_path": "CertificateOfCompletion_AWS Certified Solutions Architect  Professional SAPC01 Cert Prep 4 Cost Control.pdf",
+          "path": "CertificateOfCompletion_AWS Certified Solutions Architect  Professional SAPC01 Cert Prep 4 Cost Control.pdf",
+          "git_blob": "490afca223d1367f47e4c3a9f6ae1c93dbf794c2",
+          "bytes": 223149
+        },
+        {
+          "original_path": "CertificateOfCompletion_AWS for Developers Amazon Corretto and Java.pdf",
+          "path": "CertificateOfCompletion_AWS for Developers Amazon Corretto and Java.pdf",
+          "git_blob": "fa8b3577de88145e3fb99268bf2ea25a57d6a147",
+          "bytes": 222482
+        },
+        {
+          "original_path": "CertificateOfCompletion_AWS for Developers Identity Access Management IAM.pdf",
+          "path": "CertificateOfCompletion_AWS for Developers Identity Access Management IAM.pdf",
+          "git_blob": "272403e697c79996b2e7a1bca1dbc2d276ee2eaa",
+          "bytes": 223254
+        },
+        {
+          "original_path": "CertificateOfCompletion_Agentic AI Fundamentals Architectures Frameworks and Applications.pdf",
+          "path": "CertificateOfCompletion_Agentic AI Fundamentals Architectures Frameworks and Applications.pdf",
+          "git_blob": "291b3d073b8b15497ea88b7e83a75f3f9517d93b",
+          "bytes": 65179
+        },
+        {
+          "original_path": "CertificateOfCompletion_Amazon EC2 Fundamentals.pdf",
+          "path": "CertificateOfCompletion_Amazon EC2 Fundamentals.pdf",
+          "git_blob": "9b0cf1ab7e41f71c89581b65b1ffdb8bd654f3d1",
+          "bytes": 222104
+        },
+        {
+          "original_path": "CertificateOfCompletion_Azure DevOps Continuous Delivery with YAML Pipelines.jpg",
+          "path": "CertificateOfCompletion_Azure DevOps Continuous Delivery with YAML Pipelines.jpg",
+          "git_blob": "ee66e6edda7336e2009e229c4f24728d12bcea5b",
+          "bytes": 222039
+        },
+        {
+          "original_path": "CertificateOfCompletion_Azure DevOps Continuous Delivery with YAML Pipelines.pdf",
+          "path": "CertificateOfCompletion_Azure DevOps Continuous Delivery with YAML Pipelines.pdf",
+          "git_blob": "851aeabe6a95d5f92edff3fb8364f3d63a71d519",
+          "bytes": 212444
+        },
+        {
+          "original_path": "CertificateOfCompletion_Azure DevOps Continuous Delivery with YAML Pipelines.png",
+          "path": "CertificateOfCompletion_Azure DevOps Continuous Delivery with YAML Pipelines.png",
+          "git_blob": "efe7fa7aa2b6b3203ff4c7eb2b213f20b7c51379",
+          "bytes": 207758
+        },
+        {
+          "original_path": "CertificateOfCompletion_Build and Deploy Containerized Apps with GitHub Actions.pdf",
+          "path": "CertificateOfCompletion_Build and Deploy Containerized Apps with GitHub Actions.pdf",
+          "git_blob": "d499a239444a69b2973d70cb2cebb07a90ddaa81",
+          "bytes": 222653
+        },
+        {
+          "original_path": "CertificateOfCompletion_Building AI Agents with AutoGen.pdf",
+          "path": "CertificateOfCompletion_Building AI Agents with AutoGen.pdf",
+          "git_blob": "5569e8906c6c0a11a2a1ab5735bf4ac96967c166",
+          "bytes": 68254
+        },
+        {
+          "original_path": "CertificateOfCompletion_Building Skills with Semantic Kernel.pdf",
+          "path": "CertificateOfCompletion_Building Skills with Semantic Kernel.pdf",
+          "git_blob": "46277492e0a8f304c4bfe509e5faad5c844f8437",
+          "bytes": 71377
+        },
+        {
+          "original_path": "CertificateOfCompletion_Communication Foundations.pdf",
+          "path": "CertificateOfCompletion_Communication Foundations.pdf",
+          "git_blob": "a4c2ca3ab48a81398667c6f5ce1530a8f19d4a99",
+          "bytes": 69591
+        },
+        {
+          "original_path": "CertificateOfCompletion_Communication Skills for Modern Management.pdf",
+          "path": "CertificateOfCompletion_Communication Skills for Modern Management.pdf",
+          "git_blob": "319b25a7a8eebf56b705048a375f692338528671",
+          "bytes": 69838
+        },
+        {
+          "original_path": "CertificateOfCompletion_Continuous Integration Tools.pdf",
+          "path": "CertificateOfCompletion_Continuous Integration Tools.pdf",
+          "git_blob": "b57785dfa969a4e50cc6e3be791baf8f2c84bdaf",
+          "bytes": 221762
+        },
+        {
+          "original_path": "CertificateOfCompletion_Data Science Foundations Knowledge Graphs.pdf",
+          "path": "CertificateOfCompletion_Data Science Foundations Knowledge Graphs.pdf",
+          "git_blob": "95e7016e00abcef5a144b9b7ee34124dc7c088ea",
+          "bytes": 222545
+        },
+        {
+          "original_path": "CertificateOfCompletion_Designing a Presentation 2021.pdf",
+          "path": "CertificateOfCompletion_Designing a Presentation 2021.pdf",
+          "git_blob": "bec3597a6f784e808c614df4fd7a46eb8b1e4654",
+          "bytes": 68267
+        },
+        {
+          "original_path": "CertificateOfCompletion_DevOps Antipatterns.pdf",
+          "path": "CertificateOfCompletion_DevOps Antipatterns.pdf",
+          "git_blob": "77abe58df33d1d3424c512e6885751116e6c95b5",
+          "bytes": 221488
+        },
+        {
+          "original_path": "CertificateOfCompletion_DevOps Foundations Continuous DeliveryContinuous Integration.pdf",
+          "path": "CertificateOfCompletion_DevOps Foundations Continuous DeliveryContinuous Integration.pdf",
+          "git_blob": "e22cb7b047889652aaabfa3f236151133ffbe5bf",
+          "bytes": 222447
+        },
+        {
+          "original_path": "CertificateOfCompletion_DevOps Foundations.pdf",
+          "path": "CertificateOfCompletion_DevOps Foundations.pdf",
+          "git_blob": "96d5b90c0d6ea5c8926ebf1e77bb4478341824dc",
+          "bytes": 221694
+        },
+        {
+          "original_path": "CertificateOfCompletion_DevOps for Managers.pdf",
+          "path": "CertificateOfCompletion_DevOps for Managers.pdf",
+          "git_blob": "be14c12924672fceacd882f24de53f9b3b4274b3",
+          "bytes": 69414
+        },
+        {
+          "original_path": "CertificateOfCompletion_Docker Essential Training 4 Storage and Volumes.pdf",
+          "path": "CertificateOfCompletion_Docker Essential Training 4 Storage and Volumes.pdf",
+          "git_blob": "82716f431760079407c9e1755b2232d887521874",
+          "bytes": 222296
+        },
+        {
+          "original_path": "CertificateOfCompletion_Foundations of Raising Capital.pdf",
+          "path": "CertificateOfCompletion_Foundations of Raising Capital.pdf",
+          "git_blob": "4917931740cf8b7405f484596b6e847a91a5354c",
+          "bytes": 73305
+        },
+        {
+          "original_path": "CertificateOfCompletion_GPT4 Foundations Building AIPowered Apps.pdf",
+          "path": "CertificateOfCompletion_GPT4 Foundations Building AIPowered Apps.pdf",
+          "git_blob": "334e3a3e8f6abdb4011aba7d21aa0a63198633fa",
+          "bytes": 77019
+        },
+        {
+          "original_path": "CertificateOfCompletion_GPT4 The New GPT Release and What You Need to Know.pdf",
+          "path": "CertificateOfCompletion_GPT4 The New GPT Release and What You Need to Know.pdf",
+          "git_blob": "c4977a6de45dd908eebb748ed1cbb07bb9cce690",
+          "bytes": 75206
+        },
+        {
+          "original_path": "CertificateOfCompletion_Getting Started with ECS.pdf",
+          "path": "CertificateOfCompletion_Getting Started with ECS.pdf",
+          "git_blob": "4e79e6cbe915d07c5ab42322f755abc32ae29950",
+          "bytes": 221670
+        },
+        {
+          "original_path": "CertificateOfCompletion_HandsOn Generative AI with MultiAgent LangChain Building RealWorld Applications.pdf",
+          "path": "CertificateOfCompletion_HandsOn Generative AI with MultiAgent LangChain Building RealWorld Applications.pdf",
+          "git_blob": "d52ec4acd9ae618c4dc63c48921c308a0a497023",
+          "bytes": 71594
+        },
+        {
+          "original_path": "CertificateOfCompletion_Introduction to Prompt Engineering for Generative AI.pdf",
+          "path": "CertificateOfCompletion_Introduction to Prompt Engineering for Generative AI.pdf",
+          "git_blob": "8f318de0020ef8fa1904d3f07f0a5265a2239c48",
+          "bytes": 222492
+        },
+        {
+          "original_path": "CertificateOfCompletion_Learning AWS Single Sign On.pdf",
+          "path": "CertificateOfCompletion_Learning AWS Single Sign On.pdf",
+          "git_blob": "3b267fb636e0f478a830edde0cd59055fad24ddd",
+          "bytes": 221394
+        },
+        {
+          "original_path": "CertificateOfCompletion_Learning Cloud Computing Serverless Computing.pdf",
+          "path": "CertificateOfCompletion_Learning Cloud Computing Serverless Computing.pdf",
+          "git_blob": "0c629403135f3ee94dbfae11e3949a0e89df682c",
+          "bytes": 68569
+        },
+        {
+          "original_path": "CertificateOfCompletion_Learning FPGA Development.pdf",
+          "path": "CertificateOfCompletion_Learning FPGA Development.pdf",
+          "git_blob": "e431bdac4282e0e9c5866aacd72a037c0f213f4f",
+          "bytes": 222349
+        },
+        {
+          "original_path": "CertificateOfCompletion_Learning GitLab.pdf",
+          "path": "CertificateOfCompletion_Learning GitLab.pdf",
+          "git_blob": "6026f5b672ef04afaec6c81c3fb4dbd68cb79f8c",
+          "bytes": 221218
+        },
+        {
+          "original_path": "CertificateOfCompletion_Learning Industrial Automation.pdf",
+          "path": "CertificateOfCompletion_Learning Industrial Automation.pdf",
+          "git_blob": "e1d086ebb9aef708c02af28956a0d97cd610f88c",
+          "bytes": 221932
+        },
+        {
+          "original_path": "CertificateOfCompletion_Learning JIRA Service Desk.pdf",
+          "path": "CertificateOfCompletion_Learning JIRA Service Desk.pdf",
+          "git_blob": "34052ba7c5a3b665f5f1caf7453bc83fa693ac1c",
+          "bytes": 68246
+        },
+        {
+          "original_path": "CertificateOfCompletion_Learning Jenkins.pdf",
+          "path": "CertificateOfCompletion_Learning Jenkins.pdf",
+          "git_blob": "788d3f31c2feb4fbe0eaf25333f26e90b7c94fb1",
+          "bytes": 221442
+        },
+        {
+          "original_path": "CertificateOfCompletion_Learning NuGet.pdf",
+          "path": "CertificateOfCompletion_Learning NuGet.pdf",
+          "git_blob": "8438ee90ca3fa25ef3800aa3de70c80cc8a10c7d",
+          "bytes": 211350
+        },
+        {
+          "original_path": "CertificateOfCompletion_Learning NuGet.png",
+          "path": "CertificateOfCompletion_Learning NuGet.png",
+          "git_blob": "b85c3281609044d6c50a5136662bcf61149af796",
+          "bytes": 195713
+        },
+        {
+          "original_path": "CertificateOfCompletion_Learning SFTP.pdf",
+          "path": "CertificateOfCompletion_Learning SFTP.pdf",
+          "git_blob": "baadb50eb33e840ef6c409374ef7813c26a2af31",
+          "bytes": 74694
+        },
+        {
+          "original_path": "CertificateOfCompletion_Learning VPN.pdf",
+          "path": "CertificateOfCompletion_Learning VPN.pdf",
+          "git_blob": "e68a5b5225a9f3de7e125026e19b3a1877fd82f3",
+          "bytes": 221423
+        },
+        {
+          "original_path": "CertificateOfCompletion_Learning Zoho CRM.pdf",
+          "path": "CertificateOfCompletion_Learning Zoho CRM.pdf",
+          "git_blob": "962f5fb21c3bfad98270e0ab025543f46d40bca2",
+          "bytes": 72332
+        },
+        {
+          "original_path": "CertificateOfCompletion_Managing Python Projects.pdf",
+          "path": "CertificateOfCompletion_Managing Python Projects.pdf",
+          "git_blob": "0aab7e5a81c06981e3d038fb8b92c69b7e868a58",
+          "bytes": 222006
+        },
+        {
+          "original_path": "CertificateOfCompletion_Microsoft Azure Security Technologies AZ500 Cert Prep 3 Manage Security Operations.pdf",
+          "path": "CertificateOfCompletion_Microsoft Azure Security Technologies AZ500 Cert Prep 3 Manage Security Operations.pdf",
+          "git_blob": "ddd4ba26b6d27f1e9ff3624320e9b2871e8649b1",
+          "bytes": 213111
+        },
+        {
+          "original_path": "CertificateOfCompletion_Microsoft Azure Security Technologies AZ500 Cert Prep 3 Manage Security Operations.png",
+          "path": "CertificateOfCompletion_Microsoft Azure Security Technologies AZ500 Cert Prep 3 Manage Security Operations.png",
+          "git_blob": "a5ad5dd0282003c6e481068b4c26d1d232b55cb6",
+          "bytes": 219968
+        },
+        {
+          "original_path": "CertificateOfCompletion_Microsoft Power Automate Essential Training.pdf",
+          "path": "CertificateOfCompletion_Microsoft Power Automate Essential Training.pdf",
+          "git_blob": "7d8ad65fcf91fd7341a4be0856cedb2358d72903",
+          "bytes": 222003
+        },
+        {
+          "original_path": "CertificateOfCompletion_MySQL Installation and Configuration.pdf",
+          "path": "CertificateOfCompletion_MySQL Installation and Configuration.pdf",
+          "git_blob": "fa93952dae8642401ef2294b8833a11faa75ad29",
+          "bytes": 222108
+        },
+        {
+          "original_path": "CertificateOfCompletion_Neural Networks and Convolutional Neural Networks Essential Training.pdf",
+          "path": "CertificateOfCompletion_Neural Networks and Convolutional Neural Networks Essential Training.pdf",
+          "git_blob": "16d3b63936c6cc63121d4b803ce1d7fba072a28b",
+          "bytes": 68541
+        },
+        {
+          "original_path": "CertificateOfCompletion_Next Generation AI An Intro to GPT3.pdf",
+          "path": "CertificateOfCompletion_Next Generation AI An Intro to GPT3.pdf",
+          "git_blob": "bc8aace1aeab0a6cc4abf711c339d9e93179f676",
+          "bytes": 222048
+        },
+        {
+          "original_path": "CertificateOfCompletion_Planning and Releasing Software with Jira.pdf",
+          "path": "CertificateOfCompletion_Planning and Releasing Software with Jira.pdf",
+          "git_blob": "617b1cfaf219bda92a19ffea416656401b85a82e",
+          "bytes": 221950
+        },
+        {
+          "original_path": "CertificateOfCompletion_Programming Foundations SDKs.pdf",
+          "path": "CertificateOfCompletion_Programming Foundations SDKs.pdf",
+          "git_blob": "fa44ae4522846c326c752bdc293fcdbdef40dc7d",
+          "bytes": 69892
+        },
+        {
+          "original_path": "CertificateOfCompletion_PyTorch Essential Training Deep Learning.pdf",
+          "path": "CertificateOfCompletion_PyTorch Essential Training Deep Learning.pdf",
+          "git_blob": "f3397bc22fcfae88b519485558e10759fe3d7999",
+          "bytes": 74974
+        },
+        {
+          "original_path": "CertificateOfCompletion_Source Code Control in .NET with Git Using SourceTree.pdf",
+          "path": "CertificateOfCompletion_Source Code Control in .NET with Git Using SourceTree.pdf",
+          "git_blob": "69dd10beed5edc717dd95a2b4b2854cfe4cdc84b",
+          "bytes": 222585
+        },
+        {
+          "original_path": "CertificateOfCompletion_Startup Stories Database Programmer Outsources His Skills.pdf",
+          "path": "CertificateOfCompletion_Startup Stories Database Programmer Outsources His Skills.pdf",
+          "git_blob": "c91a2013ee628c62b0f268563ed6b4590520c406",
+          "bytes": 222455
+        },
+        {
+          "original_path": "CertificateOfCompletion_Stealth Penetration Testing with Advanced Enumeration.pdf",
+          "path": "CertificateOfCompletion_Stealth Penetration Testing with Advanced Enumeration.pdf",
+          "git_blob": "b4a80dae4d15c21830425c0768573809a42522cd",
+          "bytes": 75498
+        },
+        {
+          "original_path": "CertificateOfCompletion_Succeeding as a FirstTime Tech Manager.pdf",
+          "path": "CertificateOfCompletion_Succeeding as a FirstTime Tech Manager.pdf",
+          "git_blob": "e0d7991a246a727cbd9052721f32a50c07909d60",
+          "bytes": 75072
+        },
+        {
+          "original_path": "CertificateOfCompletion_Succeeding in DevOps.pdf",
+          "path": "CertificateOfCompletion_Succeeding in DevOps.pdf",
+          "git_blob": "a51ecef3a845da5f40f6d45a2e1e77e1ac5523fd",
+          "bytes": 221897
+        },
+        {
+          "original_path": "CertificateOfCompletion_Visual Studio Essential Training 01 Exploring the Visual Studio Ecosystem.pdf",
+          "path": "CertificateOfCompletion_Visual Studio Essential Training 01 Exploring the Visual Studio Ecosystem.pdf",
+          "git_blob": "b186ad900329d040528f2c63d4c8e47c62b4cd6d",
+          "bytes": 219208
+        },
+        {
+          "original_path": "CertificateOfCompletion_Visual Studio Essential Training 01 Exploring the Visual Studio Ecosystem.png",
+          "path": "CertificateOfCompletion_Visual Studio Essential Training 01 Exploring the Visual Studio Ecosystem.png",
+          "git_blob": "accdbd5b39b009463783e4669641c5c9271f644f",
+          "bytes": 211322
+        },
+        {
+          "original_path": "CertificateOfCompletion_Visual Studio Tools for Azure DevOps.pdf",
+          "path": "CertificateOfCompletion_Visual Studio Tools for Azure DevOps.pdf",
+          "git_blob": "c62a64cc8fa9e17aa984e85b82b16e0767bc0cf2",
+          "bytes": 212018
+        },
+        {
+          "original_path": "CertificateOfCompletion_Visual Studio Tools for Azure DevOps.png",
+          "path": "CertificateOfCompletion_Visual Studio Tools for Azure DevOps.png",
+          "git_blob": "8cbb8c73da7bf994cf6183bc4e0bed0d5af217c1",
+          "bytes": 201699
+        },
+        {
+          "original_path": "FPGFdevelopment.png",
+          "path": "FPGFdevelopment.png",
+          "git_blob": "6e573136f164ca3d94e8391060599b1ddd508646",
+          "bytes": 893101
+        },
+        {
+          "original_path": "MicrosoftAzureScore.png",
+          "path": "MicrosoftAzureScore.png",
+          "git_blob": "9d24f3e2dfb0de104a2d6b14e3cdfa5127fa034c",
+          "bytes": 523533
+        },
+        {
+          "original_path": "README.md",
+          "path": "original-readme.txt",
+          "git_blob": "acef1d141da46a44e7d46ce75bb2639685cb2ca5",
+          "bytes": 3222
+        },
+        {
+          "original_path": "Using Azure Data Lake Storage Gen2.png",
+          "path": "Using Azure Data Lake Storage Gen2.png",
+          "git_blob": "0577f3662e906d4e79a905431fa4cf2a456babe9",
+          "bytes": 251393
+        },
+        {
+          "original_path": "Using SQL in Azure Databricks to Answer Business Questions.png",
+          "path": "Using SQL in Azure Databricks to Answer Business Questions.png",
+          "git_blob": "8e61490242ab92cac41e72c0cf639fa30d2cd5c7",
+          "bytes": 308288
+        },
+        {
+          "original_path": "aggregating-data-with-amazon-managed-streaming-for-apache-kafka-msk.png",
+          "path": "aggregating-data-with-amazon-managed-streaming-for-apache-kafka-msk.png",
+          "git_blob": "9069d2cbcf6c199775f7892f04a321511c21767e",
+          "bytes": 396996
+        },
+        {
+          "original_path": "amazon-lex-chatbots.png",
+          "path": "amazon-lex-chatbots.png",
+          "git_blob": "d4ea1b963ac3583f702d76bb76fa4e053000ee89",
+          "bytes": 710155
+        },
+        {
+          "original_path": "aws-deploy-stateful-application-in-kubernetes-cluster.png",
+          "path": "aws-deploy-stateful-application-in-kubernetes-cluster.png",
+          "git_blob": "ac7778da8eb603a54bce5b2ed36837ac85cc6302",
+          "bytes": 442625
+        },
+        {
+          "original_path": "aws-kubernetes-dashboard.png",
+          "path": "aws-kubernetes-dashboard.png",
+          "git_blob": "58ebfe49682e1e569ac84b92f6a38596b194d278",
+          "bytes": 395346
+        },
+        {
+          "original_path": "aws-kubernetes-statefulsets-mysql.png",
+          "path": "aws-kubernetes-statefulsets-mysql.png",
+          "git_blob": "250d008c8834e4eb4a50a56028c032af7a6e49f0",
+          "bytes": 393938
+        },
+        {
+          "original_path": "aws-overview-iam.png",
+          "path": "aws-overview-iam.png",
+          "git_blob": "10feec6ee8d42220fd65d4705a831a53aa53cddc",
+          "bytes": 702801
+        },
+        {
+          "original_path": "aws-quiz.png",
+          "path": "aws-quiz.png",
+          "git_blob": "c8e05a9fa84c323bcaeba924909856344666677f",
+          "bytes": 310586
+        },
+        {
+          "original_path": "aws-quiz1.png",
+          "path": "aws-quiz1.png",
+          "git_blob": "f5c655aebc53b0cc2047e0429f7572514f643a3b",
+          "bytes": 277716
+        },
+        {
+          "original_path": "aws-sentiment-analysis.png",
+          "path": "aws-sentiment-analysis.png",
+          "git_blob": "55b6417ed036414b31d67368b2cf1238bc8c8cf2",
+          "bytes": 404550
+        },
+        {
+          "original_path": "az-900-exam-prep.png",
+          "path": "az-900-exam-prep.png",
+          "git_blob": "c5f0ff0ad7bab75747e252d964ce6a7c664888c6",
+          "bytes": 366186
+        },
+        {
+          "original_path": "az-900-exam-preparation-microsoft-azure-fundamentals.pdf",
+          "path": "az-900-exam-preparation-microsoft-azure-fundamentals.pdf",
+          "git_blob": "7a1df040d925907892623309d5c40af55cc3e6a2",
+          "bytes": 742201
+        },
+        {
+          "original_path": "az-900-exam-preparation-microsoft-azure-fundamentals.png",
+          "path": "az-900-exam-preparation-microsoft-azure-fundamentals.png",
+          "git_blob": "104e74ad7de6f9a707adf440c57497eb53e35f66",
+          "bytes": 1093631
+        },
+        {
+          "original_path": "az-900-microsoft-azure-fundamentals-exam-session-passed-100-100-areas-tested.png",
+          "path": "az-900-microsoft-azure-fundamentals-exam-session-passed-100-100-areas-tested.png",
+          "git_blob": "d1b3be1a51f408626df31dc2599ec050248f0971",
+          "bytes": 228882
+        },
+        {
+          "original_path": "az-900-microsoft-azure-fundamentals-exam-session-passed-100-100.png",
+          "path": "az-900-microsoft-azure-fundamentals-exam-session-passed-100-100.png",
+          "git_blob": "5f5adaa85a2a032d51307e81c5dfcf7674ea5942",
+          "bytes": 303914
+        },
+        {
+          "original_path": "azure-artemp-profile.png",
+          "path": "azure-artemp-profile.png",
+          "git_blob": "45400881eb502fbd0520c31e76a17f36901e90fa",
+          "bytes": 425765
+        },
+        {
+          "original_path": "azure-data-lake-store.png",
+          "path": "azure-data-lake-store.png",
+          "git_blob": "6cc1b174dd233dfc84c949fc8cd65cb85cb02b00",
+          "bytes": 233236
+        },
+        {
+          "original_path": "azure-data-lakes-gen2.png",
+          "path": "azure-data-lakes-gen2.png",
+          "git_blob": "b247e612115fec98610a997c16dda70ed02343d1",
+          "bytes": 620342
+        },
+        {
+          "original_path": "azure-databricks-and-datalake-storage-playground.png",
+          "path": "azure-databricks-and-datalake-storage-playground.png",
+          "git_blob": "e039b82f3c0208ec077ae08f8c4f115ad668445d",
+          "bytes": 489769
+        },
+        {
+          "original_path": "azure-exam-az-900.png",
+          "path": "azure-exam-az-900.png",
+          "git_blob": "dcfddfc1162d60be103bf9a3ceff3ba24baf173b",
+          "bytes": 418181
+        },
+        {
+          "original_path": "azure-intro-machine-learning-studio.png",
+          "path": "azure-intro-machine-learning-studio.png",
+          "git_blob": "96c2f7d8f50de50374c4718f3de4a30b6f519203",
+          "bytes": 454436
+        },
+        {
+          "original_path": "azure-intro-machine-learning.png",
+          "path": "azure-intro-machine-learning.png",
+          "git_blob": "096347cf9e60d96c5c3ef6bea8efad5ce79af7bb",
+          "bytes": 472271
+        },
+        {
+          "original_path": "azure-machine-learning-pipeline-design.png",
+          "path": "azure-machine-learning-pipeline-design.png",
+          "git_blob": "2833702ce5ef1bdb79cd6e6f21ee2bc4d8e1ef2e",
+          "bytes": 280480
+        },
+        {
+          "original_path": "azure-quiz-ml-studio.png",
+          "path": "azure-quiz-ml-studio.png",
+          "git_blob": "e4594e548c2046f52926646e3ab03d834e7db002",
+          "bytes": 285982
+        },
+        {
+          "original_path": "azure-quiz.png",
+          "path": "azure-quiz.png",
+          "git_blob": "1523fdde4b7d384d8521df604dd583ad52b7a4c3",
+          "bytes": 255889
+        },
+        {
+          "original_path": "azure-quiz1.png",
+          "path": "azure-quiz1.png",
+          "git_blob": "e39392748065da5f70eafc7328b5ba781281ac51",
+          "bytes": 277853
+        },
+        {
+          "original_path": "azure-quiz2.png",
+          "path": "azure-quiz2.png",
+          "git_blob": "3d8262ea41501b550e8a877d39babd3e3c9bc1ab",
+          "bytes": 269638
+        },
+        {
+          "original_path": "azure-quiz3.png",
+          "path": "azure-quiz3.png",
+          "git_blob": "6ae30fde13f5fd8d8c2133a1aa18652b94f61c70",
+          "bytes": 279698
+        },
+        {
+          "original_path": "azure-start-virtual-machine-in-windows.png",
+          "path": "azure-start-virtual-machine-in-windows.png",
+          "git_blob": "59481070aeb39ec1cd76895b1bcec1de5faa969d",
+          "bytes": 518565
+        },
+        {
+          "original_path": "azure-storage-products.png",
+          "path": "azure-storage-products.png",
+          "git_blob": "6655a5e3f1f1458ef33275ad2213f22df511faa8",
+          "bytes": 481090
+        },
+        {
+          "original_path": "azure-text-analytics-cognitive-services-api.png",
+          "path": "azure-text-analytics-cognitive-services-api.png",
+          "git_blob": "88ea0e285be94cf78c368d1d42f7134fc3205779",
+          "bytes": 488197
+        },
+        {
+          "original_path": "azure-using-machine-learning-sdk.png",
+          "path": "azure-using-machine-learning-sdk.png",
+          "git_blob": "5786d0dd8360c660e461a34a8481f522cc6da8ce",
+          "bytes": 430122
+        },
+        {
+          "original_path": "cloudacademy.png",
+          "path": "cloudacademy.png",
+          "git_blob": "9ce65290e4b8b79b6384f451e410ca270da19e6a",
+          "bytes": 466639
+        },
+        {
+          "original_path": "cloudacademy_activity.pdf",
+          "path": "cloudacademy_activity.pdf",
+          "git_blob": "b8313f5e63573b33334311d94efbacae1a89da5c",
+          "bytes": 363889
+        },
+        {
+          "original_path": "cnn-tensorflow.pdf",
+          "path": "cnn-tensorflow.pdf",
+          "git_blob": "a446ea494406fd2f11cdd886800f808885d2d05a",
+          "bytes": 924736
+        },
+        {
+          "original_path": "fundamentals-of-amazon-msk-amazon-managed-streaming-for-apache-kafka.png",
+          "path": "fundamentals-of-amazon-msk-amazon-managed-streaming-for-apache-kafka.png",
+          "git_blob": "98c175e2b99cd6ea13013035d1f33668def382fb",
+          "bytes": 417263
+        },
+        {
+          "original_path": "gRPC_Consuming_theModelServed_by_TensorFlow_Serving.ipynb",
+          "path": "gRPC_Consuming_theModelServed_by_TensorFlow_Serving.ipynb",
+          "git_blob": "c0964a5f192c24de7d5159baff175a7ccdbfa84f",
+          "bytes": 4849
+        },
+        {
+          "original_path": "kubernetes-pod-design-for-application-developers.png",
+          "path": "kubernetes-pod-design-for-application-developers.png",
+          "git_blob": "4936f7888ea162a7728cbacd2c4eda3b3a2b9a00",
+          "bytes": 465329
+        },
+        {
+          "original_path": "microsoft-azure-artemp-overall-score.png",
+          "path": "microsoft-azure-artemp-overall-score.png",
+          "git_blob": "ea71e245a5496101bebdd8d124b03f71afa07f0e",
+          "bytes": 464131
+        },
+        {
+          "original_path": "microsoft-azure-score.png",
+          "path": "microsoft-azure-score.png",
+          "git_blob": "22ed468095a094c1fcc37e4f9459ed09cf82adcd",
+          "bytes": 375825
+        },
+        {
+          "original_path": "mxnet.png",
+          "path": "mxnet.png",
+          "git_blob": "04bfc9df596d160b8f050853971b57752f745951",
+          "bytes": 493035
+        },
+        {
+          "original_path": "running-spark-on-azure-databricks test-session.png",
+          "path": "running-spark-on-azure-databricks test-session.png",
+          "git_blob": "643554d7694599d20216afa1c7684ce728549607",
+          "bytes": 264915
+        },
+        {
+          "original_path": "running-spark-on-azure-databricks.png",
+          "path": "running-spark-on-azure-databricks.png",
+          "git_blob": "a034e6c8390cf94a654fb009548f78405df65aad",
+          "bytes": 468910
+        },
+        {
+          "original_path": "single-neuron-neural-network.ipynb",
+          "path": "single-neuron-neural-network.ipynb",
+          "git_blob": "3c22eace9220714e5a9f385d3d8f0ee94a30e2a7",
+          "bytes": 32476
+        },
+        {
+          "original_path": "using-sql-in-azure-databricks-to-answer-business-questions-exam-session-score-100-100.png",
+          "path": "using-sql-in-azure-databricks-to-answer-business-questions-exam-session-score-100-100.png",
+          "git_blob": "e93bb3e9ff0d2207202a640f9c02622a0fb203ff",
+          "bytes": 309003
+        },
+        {
+          "original_path": "using-sql-in-azure-databricks-to-answer-business-questions-learning-path-completed.png",
+          "path": "using-sql-in-azure-databricks-to-answer-business-questions-learning-path-completed.png",
+          "git_blob": "0aa10a33508ee6a365d142bbad15af9ba4e53a42",
+          "bytes": 968832
+        },
+        {
+          "original_path": "using-sql-in-azure-databricks-to-answer-business-questions-learning-path-sql-assessed-skills-progress.png",
+          "path": "using-sql-in-azure-databricks-to-answer-business-questions-learning-path-sql-assessed-skills-progress.png",
+          "git_blob": "697a4e9b84d4f9aaf344de451313f3628fdfcde3",
+          "bytes": 248090
+        },
+        {
+          "original_path": "using-sql-in-azure-databricks-to-answer-business-questions-learning-path.png",
+          "path": "using-sql-in-azure-databricks-to-answer-business-questions-learning-path.png",
+          "git_blob": "769266c11ae72580d56549370c7ae4cb4999b1f4",
+          "bytes": 707683
+        },
+        {
+          "original_path": "using-sql-in-azure-databricks-to-answer-business-questions.jpg",
+          "path": "using-sql-in-azure-databricks-to-answer-business-questions.jpg",
+          "git_blob": "045c8d7358ae6403342c3ef327b5334e9f41f662",
+          "bytes": 885431
+        },
+        {
+          "original_path": "using-sql-in-azure-databricks-to-answer-business-questions.pdf",
+          "path": "using-sql-in-azure-databricks-to-answer-business-questions.pdf",
+          "git_blob": "8531fbd537d14e0f515dbc666ee759953294c91e",
+          "bytes": 743010
+        },
+        {
+          "original_path": "using-sql-in-azure-databricks-to-answer-business-questions.png",
+          "path": "using-sql-in-azure-databricks-to-answer-business-questions.png",
+          "git_blob": "f534c291e3e436472fce8a221750012c97d1989c",
+          "bytes": 966147
+        }
+      ]
+    },
+    {
+      "folder": "datacamp-python-r-sql-machine-learning-certificates",
+      "original_repository": "artemponomarevjetski/datacamp-python-r-sql-machine-learning-certificates",
+      "branch": "master",
+      "commit": "7fc2b52f18c4841b7c9954a6450e07badadfff58",
+      "files": [
+        {
+          "original_path": "Advanced Deep Learning with Keras - Statement of | DataCamp.pdf",
+          "path": "Advanced Deep Learning with Keras - Statement of - DataCamp.pdf",
+          "git_blob": "108802d82c5619569fd8463d0fafc820b14d6b12",
+          "bytes": 1480788
+        },
+        {
+          "original_path": "Biomedical Image Analysis in Python - Statement of | DataCamp.pdf",
+          "path": "Biomedical Image Analysis in Python - Statement of - DataCamp.pdf",
+          "git_blob": "52add0a091453b2d473ac707252f365e3cf1cabd",
+          "bytes": 1479247
+        },
+        {
+          "original_path": "Cleaning Data with PySpark - Statement of Accomplishment | DataCamp.pdf",
+          "path": "Cleaning Data with PySpark - Statement of Accomplishment - DataCamp.pdf",
+          "git_blob": "1d9acac0eab1c32509dc8ab0c1b8159434241b49",
+          "bytes": 1479445
+        },
+        {
+          "original_path": "Data Scientist - Statement of Accomplishment | DataCamp.pdf",
+          "path": "Data Scientist - Statement of Accomplishment - DataCamp.pdf",
+          "git_blob": "9f344bd8ca4be2bec02b2da2de59efa36aa22603",
+          "bytes": 313339
+        },
+        {
+          "original_path": "Data Scientist with Python Track.pdf",
+          "path": "Data Scientist with Python Track.pdf",
+          "git_blob": "9ff6ef5f546b3c8b3b71c31e95a3f86e21fe6a2b",
+          "bytes": 194446
+        },
+        {
+          "original_path": "Feature Engineering for NLP in Python - Statement of | DataCamp.pdf",
+          "path": "Feature Engineering for NLP in Python - Statement of - DataCamp.pdf",
+          "git_blob": "03ec25fde53c55a6ea68e7b054a6d293c61d046c",
+          "bytes": 1480138
+        },
+        {
+          "original_path": "Hyperparameter Tuning in Python - Statement of | DataCamp.pdf",
+          "path": "Hyperparameter Tuning in Python - Statement of - DataCamp.pdf",
+          "git_blob": "bedd771357cfce98c68b0d421c215d7b6639e11a",
+          "bytes": 1480098
+        },
+        {
+          "original_path": "Image Processing in Python - Statement of Accomplishment | DataCamp.pdf",
+          "path": "Image Processing in Python - Statement of Accomplishment - DataCamp.pdf",
+          "git_blob": "66af9bd3a30e0ade4e2f01187f787248b3b9f965",
+          "bytes": 1479332
+        },
+        {
+          "original_path": "Image Processing with Keras in Python - Statement of | DataCamp.pdf",
+          "path": "Image Processing with Keras in Python - Statement of - DataCamp.pdf",
+          "git_blob": "c3a0036bda80cb5ec1ba13fd4c11c3e7b9ca62bd",
+          "bytes": 1480178
+        },
+        {
+          "original_path": "Interactive Data Visualization with Bokeh - Statement of | DataCamp.pdf",
+          "path": "Interactive Data Visualization with Bokeh - Statement of - DataCamp.pdf",
+          "git_blob": "e8a90d8e1a8a2d14902729553f8b8914ddf6c26c",
+          "bytes": 1480588
+        },
+        {
+          "original_path": "Introduction to AWS Boto in Python - Statement of | DataCamp.pdf",
+          "path": "Introduction to AWS Boto in Python - Statement of - DataCamp.pdf",
+          "git_blob": "ca53a759cc8ef7f32b67a2f6212b69bc319159c8",
+          "bytes": 1480205
+        },
+        {
+          "original_path": "Introduction to Deep Learning in Python - Statement of | DataCamp.pdf",
+          "path": "Introduction to Deep Learning in Python - Statement of - DataCamp.pdf",
+          "git_blob": "26cbb49a99b61189e21ebb51738eee83cd077826",
+          "bytes": 1480320
+        },
+        {
+          "original_path": "Introduction to Deep Learning with Keras - Statement of | DataCamp.pdf",
+          "path": "Introduction to Deep Learning with Keras - Statement of - DataCamp.pdf",
+          "git_blob": "535604f14810498d8d102b4740d9134a849acd9c",
+          "bytes": 1481059
+        },
+        {
+          "original_path": "Introduction to Deep Learning with PyTorch - Statement of | DataCamp.pdf",
+          "path": "Introduction to Deep Learning with PyTorch - Statement of - DataCamp.pdf",
+          "git_blob": "1ef215884d7e38ae1caa8037b57a0867ad7364fd",
+          "bytes": 1479640
+        },
+        {
+          "original_path": "Introduction to Scala - Statement of Accomplishment | DataCamp.pdf",
+          "path": "Introduction to Scala - Statement of Accomplishment - DataCamp.pdf",
+          "git_blob": "b957706f83ee864497fbe020f10c2a3d5c03ae66",
+          "bytes": 1479569
+        },
+        {
+          "original_path": "Machine Learning Scientist - Statement of Accomplishment | DataCamp.pdf",
+          "path": "Machine Learning Scientist - Statement of Accomplishment - DataCamp.pdf",
+          "git_blob": "ec924aab9fb536a1c67c0ab62eab980cd3d42fcb",
+          "bytes": 314260
+        },
+        {
+          "original_path": "Parallel Programming with Dask in Python - Statement of | DataCamp.pdf",
+          "path": "Parallel Programming with Dask in Python - Statement of - DataCamp.pdf",
+          "git_blob": "8f69cbf197bd7155a37c2276315dfc9292554ed1",
+          "bytes": 1480131
+        },
+        {
+          "original_path": "R-programming.pdf",
+          "path": "R-programming.pdf",
+          "git_blob": "c55594adc75e7da51a6136ddbfd4c30fdd3660fb",
+          "bytes": 193722
+        },
+        {
+          "original_path": "Supervised Learning with scikit-learn - Statement of | DataCamp.pdf",
+          "path": "Supervised Learning with scikit-learn - Statement of - DataCamp.pdf",
+          "git_blob": "3f25ec578cc75c9445cb3193315c7224b1d06315",
+          "bytes": 1479586
+        },
+        {
+          "original_path": "Unit Testing for Data Science in Python - Statement of | DataCamp.pdf",
+          "path": "Unit Testing for Data Science in Python - Statement of - DataCamp.pdf",
+          "git_blob": "7e251a13b8865732a650913cb4cdac6fe864c7fc",
+          "bytes": 62714
+        },
+        {
+          "original_path": "Winning a Kaggle Competition in Python - Statement of | DataCamp.pdf",
+          "path": "Winning a Kaggle Competition in Python - Statement of - DataCamp.pdf",
+          "git_blob": "e865b672fa64705e8440be2403f7c66b6f697f3d",
+          "bytes": 1480079
+        },
+        {
+          "original_path": "art's-steep-learning-curve.png",
+          "path": "art's-steep-learning-curve.png",
+          "git_blob": "a1a6a4c8468ec09f0ff8c70e3dbc478dc030f273",
+          "bytes": 323351
+        },
+        {
+          "original_path": "cloud-computing-for-everyone.pdf",
+          "path": "cloud-computing-for-everyone.pdf",
+          "git_blob": "0c3505e4666bd1dfed29dc3ca8dd16dd744ed3c8",
+          "bytes": 207213
+        },
+        {
+          "original_path": "data-analysis-in-sql-postgre.png",
+          "path": "data-analysis-in-sql-postgre.png",
+          "git_blob": "2fef9d001984b6b02c17250885df75c1609e6ed4",
+          "bytes": 640564
+        },
+        {
+          "original_path": "data-engineering-for-everyone.pdf",
+          "path": "data-engineering-for-everyone.pdf",
+          "git_blob": "4693d645e34ef5c9d6b458440379275a2552820a",
+          "bytes": 50903
+        },
+        {
+          "original_path": "data-manipulation-with-R.png",
+          "path": "data-manipulation-with-R.png",
+          "git_blob": "f46bcbbecc784cbf0a2c446a01f3563a9b740f43",
+          "bytes": 228585
+        },
+        {
+          "original_path": "data-manipulation-with-python.png",
+          "path": "data-manipulation-with-python.png",
+          "git_blob": "8e3675d34393bcb44b4e8fa6a675d4c6b64a3668",
+          "bytes": 680482
+        },
+        {
+          "original_path": "data-visualization-with-R.png",
+          "path": "data-visualization-with-R.png",
+          "git_blob": "dabc9f8db364d4c762e80189e4e83827d695ddff",
+          "bytes": 249378
+        },
+        {
+          "original_path": "data-visualization-with-python.png",
+          "path": "data-visualization-with-python.png",
+          "git_blob": "940473ae2f591f03a1294aaaf24d3d6e28ad5c2d",
+          "bytes": 642130
+        },
+        {
+          "original_path": "datacamp-all-tests-at-100-percentile1.png",
+          "path": "datacamp-all-tests-at-100-percentile1.png",
+          "git_blob": "f26b4c6739f0a12880f9354c8939f0abb47c4205",
+          "bytes": 632777
+        },
+        {
+          "original_path": "datacamp-all-tests-at-100-percentile2.png",
+          "path": "datacamp-all-tests-at-100-percentile2.png",
+          "git_blob": "41446ef048187acedccc7b9dd54b47058ca95e4e",
+          "bytes": 464937
+        },
+        {
+          "original_path": "datacamp-all-tests-at-100-percentile3.png",
+          "path": "datacamp-all-tests-at-100-percentile3.png",
+          "git_blob": "84f16fe8669bc245c6274baa9953488e3c90f214",
+          "bytes": 404178
+        },
+        {
+          "original_path": "importing -and-cleaning-data-with-r.png",
+          "path": "importing -and-cleaning-data-with-r.png",
+          "git_blob": "bc2c38e157802567fca45c26379974c81ff736bf",
+          "bytes": 229124
+        },
+        {
+          "original_path": "importing-and-cleaning-data-with-python.png",
+          "path": "importing-and-cleaning-data-with-python.png",
+          "git_blob": "ad1978678de2af2a38180b6108d55dc442783e18",
+          "bytes": 674667
+        },
+        {
+          "original_path": "machine-learning-fundamentals-in-R.pdf",
+          "path": "machine-learning-fundamentals-in-R.pdf",
+          "git_blob": "04f314ad0ebb35b5ce957b4bb87034a169ed0094",
+          "bytes": 182992
+        },
+        {
+          "original_path": "machine-learning-fundamentals-in-python.png",
+          "path": "machine-learning-fundamentals-in-python.png",
+          "git_blob": "787d60412b8106ce393f1b8bb28ed0942dd310eb",
+          "bytes": 748211
+        },
+        {
+          "original_path": "mission-accomplished.png",
+          "path": "mission-accomplished.png",
+          "git_blob": "819af0187346acd47b2847195e72b8f0a29ae080",
+          "bytes": 719279
+        },
+        {
+          "original_path": "object-oriented-programming-in-python.pdf",
+          "path": "object-oriented-programming-in-python.pdf",
+          "git_blob": "84a5b67ec3a23b60c0e9fa5aba1573b19c27ff5e",
+          "bytes": 206975
+        },
+        {
+          "original_path": "pandas Foundations - Statement of Accomplishment | DataCamp.pdf",
+          "path": "pandas Foundations - Statement of Accomplishment - DataCamp.pdf",
+          "git_blob": "05e3b276103ed05080a5215dd83ec3676f2efe47",
+          "bytes": 1478368
+        },
+        {
+          "original_path": "python-programming.png",
+          "path": "python-programming.png",
+          "git_blob": "8cb2f81bab32caf9fe3960a7d7ac96f64b40eb2f",
+          "bytes": 743619
+        },
+        {
+          "original_path": "statistics-fundamentals-with-R.png",
+          "path": "statistics-fundamentals-with-R.png",
+          "git_blob": "318718b1f24ca65a8e07444c703ce72a6585dd6a",
+          "bytes": 995819
+        },
+        {
+          "original_path": "statistics-fundamentals-with-python.png",
+          "path": "statistics-fundamentals-with-python.png",
+          "git_blob": "873f41ab20ee33a85709b53a069c99a2ebd754d4",
+          "bytes": 760716
+        },
+        {
+          "original_path": "understanding-and-Interpreting-data.png",
+          "path": "understanding-and-Interpreting-data.png",
+          "git_blob": "711e32058c5f27402999d084401147a1741e2110",
+          "bytes": 686388
+        }
+      ]
+    },
+    {
+      "folder": "culture-fit",
+      "original_repository": "artemponomarevjetski/culture-fit",
+      "branch": "main",
+      "commit": "a7bb09c72c71925fd9504b591a9b5d8594857841",
+      "files": [
+        {
+          "original_path": "CertificateOfCompletion_Agile Software Development.pdf",
+          "path": "CertificateOfCompletion_Agile Software Development.pdf",
+          "git_blob": "ee0787438ec33e3e0ab08fb12219de50acb586b1",
+          "bytes": 221929
+        },
+        {
+          "original_path": "CertificateOfCompletion_Betty Liu on Career Success.pdf",
+          "path": "CertificateOfCompletion_Betty Liu on Career Success.pdf",
+          "git_blob": "b4842660ef12efbdd80de369f19de3e5e68adb9e",
+          "bytes": 211183
+        },
+        {
+          "original_path": "CertificateOfCompletion_Betty Liu on Career Success.png",
+          "path": "CertificateOfCompletion_Betty Liu on Career Success.png",
+          "git_blob": "5c3b541bdb8367331726de35831f640373cc7d1c",
+          "bytes": 197757
+        },
+        {
+          "original_path": "CertificateOfCompletion_Brad Feld on Raising Capital.pdf",
+          "path": "CertificateOfCompletion_Brad Feld on Raising Capital.pdf",
+          "git_blob": "fe34bce2e06ba7b785223ded36d95cb03b7bede0",
+          "bytes": 221811
+        },
+        {
+          "original_path": "CertificateOfCompletion_Climate Adaptation and the Cost of Inaction.pdf",
+          "path": "CertificateOfCompletion_Climate Adaptation and the Cost of Inaction.pdf",
+          "git_blob": "0012b792da84cea494846091cb02d915f6524981",
+          "bytes": 69395
+        },
+        {
+          "original_path": "CertificateOfCompletion_Communication Foundations 2018.pdf",
+          "path": "CertificateOfCompletion_Communication Foundations 2018.pdf",
+          "git_blob": "28c6827cf74ae3b217c755b69ac50dc6234293c4",
+          "bytes": 68451
+        },
+        {
+          "original_path": "CertificateOfCompletion_Confident Communication for Introverts.pdf",
+          "path": "CertificateOfCompletion_Confident Communication for Introverts.pdf",
+          "git_blob": "b93c869ef11b08224e572a3afdda4f58d9a9f1f4",
+          "bytes": 69725
+        },
+        {
+          "original_path": "CertificateOfCompletion_Foundations of Raising Capital.pdf",
+          "path": "CertificateOfCompletion_Foundations of Raising Capital.pdf",
+          "git_blob": "4917931740cf8b7405f484596b6e847a91a5354c",
+          "bytes": 73305
+        },
+        {
+          "original_path": "CertificateOfCompletion_Leading a CustomerCentric Culture.pdf",
+          "path": "CertificateOfCompletion_Leading a CustomerCentric Culture.pdf",
+          "git_blob": "10cd9a20878671469e9c0ecb8b913802cd18a057",
+          "bytes": 211761
+        },
+        {
+          "original_path": "CertificateOfCompletion_Leading a CustomerCentric Culture.png",
+          "path": "CertificateOfCompletion_Leading a CustomerCentric Culture.png",
+          "git_blob": "998221f8e2cb11177746f05c9ccc466703f3c7d7",
+          "bytes": 199682
+        },
+        {
+          "original_path": "CertificateOfCompletion_Negotiating Your Job Offer.pdf",
+          "path": "CertificateOfCompletion_Negotiating Your Job Offer.pdf",
+          "git_blob": "792164ce485b441cc07c8588058b5a2955b75808",
+          "bytes": 211848
+        },
+        {
+          "original_path": "CertificateOfCompletion_Negotiating Your Job Offer.png",
+          "path": "CertificateOfCompletion_Negotiating Your Job Offer.png",
+          "git_blob": "c170e05c37dea0d26d85d1c8e6ee359af6199488",
+          "bytes": 199004
+        },
+        {
+          "original_path": "CertificateOfCompletion_Succeeding as a FirstTime Tech Manager.pdf",
+          "path": "CertificateOfCompletion_Succeeding as a FirstTime Tech Manager.pdf",
+          "git_blob": "e0d7991a246a727cbd9052721f32a50c07909d60",
+          "bytes": 75072
+        },
+        {
+          "original_path": "CertificateOfCompletion_Succeeding in a New Job.pdf",
+          "path": "CertificateOfCompletion_Succeeding in a New Job.pdf",
+          "git_blob": "4d623feede997e2eeb6b9183e700f2f0ed7dcb7a",
+          "bytes": 243071
+        },
+        {
+          "original_path": "CertificateOfCompletion_Tech Career Skills Moving from Developer to Engineering Manager.pdf",
+          "path": "CertificateOfCompletion_Tech Career Skills Moving from Developer to Engineering Manager.pdf",
+          "git_blob": "0e98c9f542047b89a432e1a737fbf1606a52c363",
+          "bytes": 222448
+        },
+        {
+          "original_path": "CertificateOfCompletion_The 45Minute Business Plan.pdf",
+          "path": "CertificateOfCompletion_The 45Minute Business Plan.pdf",
+          "git_blob": "4738788032f085a76faf4c224b489e01ec6e213c",
+          "bytes": 221935
+        },
+        {
+          "original_path": "README.md",
+          "path": "original-readme.txt",
+          "git_blob": "7eb6b7973a796f3442fc3f8307137a2fdc88d6ac",
+          "bytes": 2137
+        },
+        {
+          "original_path": "problem-solver.png",
+          "path": "problem-solver.png",
+          "git_blob": "066006412b21fb6ca54b7d269f3df89097cdb983",
+          "bytes": 842312
+        }
+      ]
+    },
+    {
+      "folder": "all-computer-languages-polymath",
+      "original_repository": "artemponomarevjetski/all-computer-languages-polymath",
+      "branch": "main",
+      "commit": "67c4a3d8cff548be222702179af8ccd1adb4449f",
+      "files": [
+        {
+          "original_path": "C#.png",
+          "path": "C#.png",
+          "git_blob": "f56b4454b2ae5f8abd9e37abbb01e2cf39d1e762",
+          "bytes": 963226
+        },
+        {
+          "original_path": "C++LinkedIn-skill-assessment-badge.png",
+          "path": "C++LinkedIn-skill-assessment-badge.png",
+          "git_blob": "5df7883cc239b73556166542ab479203ee45890d",
+          "bytes": 308375
+        },
+        {
+          "original_path": "C++_score.pdf",
+          "path": "C++_score.pdf",
+          "git_blob": "584ac6310570eaecd31db1c9ea2482371552aaeb",
+          "bytes": 409964
+        },
+        {
+          "original_path": "C++_score.png",
+          "path": "C++_score.png",
+          "git_blob": "fe1765bc555a517c433ddecb19c6fe9a6609f94a",
+          "bytes": 474026
+        },
+        {
+          "original_path": "CertificateOfCompletion_Advanced C Programming Integrating C and Assembly Language.pdf",
+          "path": "CertificateOfCompletion_Advanced C Programming Integrating C and Assembly Language.pdf",
+          "git_blob": "ac977b438c5bf91839f9f2a40188a3c648e69af4",
+          "bytes": 222564
+        },
+        {
+          "original_path": "CertificateOfCompletion_Building Tools with Python.pdf",
+          "path": "CertificateOfCompletion_Building Tools with Python.pdf",
+          "git_blob": "77fc228dc3d02f3cfb765e8a32791987bac8223c",
+          "bytes": 221978
+        },
+        {
+          "original_path": "CertificateOfCompletion_Get Ready for Your Coding Interview.pdf",
+          "path": "CertificateOfCompletion_Get Ready for Your Coding Interview.pdf",
+          "git_blob": "e19c0339ee41e8fca283c024e7162706ddcc9eb5",
+          "bytes": 222139
+        },
+        {
+          "original_path": "CertificateOfCompletion_Managing Python Projects.pdf",
+          "path": "CertificateOfCompletion_Managing Python Projects.pdf",
+          "git_blob": "0e61ba1c3c997f99725ccffeb917119e96bb4ae2",
+          "bytes": 222006
+        },
+        {
+          "original_path": "CertificateOfCompletion_Python Code Challenges .pdf",
+          "path": "CertificateOfCompletion_Python Code Challenges .pdf",
+          "git_blob": "51edd60f801542194477dadb2d524df47bc4d27e",
+          "bytes": 221737
+        },
+        {
+          "original_path": "CertificateOfCompletion_Python Data Structures  Trees.pdf",
+          "path": "CertificateOfCompletion_Python Data Structures  Trees.pdf",
+          "git_blob": "78862e7cc4ddb395c17e483b22b3c0afa6e5ca05",
+          "bytes": 222040
+        },
+        {
+          "original_path": "CertificateOfCompletion_Python ObjectOriented Programming.pdf",
+          "path": "CertificateOfCompletion_Python ObjectOriented Programming.pdf",
+          "git_blob": "f53cdd0ce026b257014cf14ac38eab030ab13938",
+          "bytes": 222198
+        },
+        {
+          "original_path": "CertificateOfCompletion_Swift Code Challenges.pdf",
+          "path": "CertificateOfCompletion_Swift Code Challenges.pdf",
+          "git_blob": "e7d5139f091bf953d48eae2056804a672028d81a",
+          "bytes": 222036
+        },
+        {
+          "original_path": "CertificateOfCompletion_TensorFlow Neural Networks and Working with Tables.pdf",
+          "path": "CertificateOfCompletion_TensorFlow Neural Networks and Working with Tables.pdf",
+          "git_blob": "16e138f76c8ef86caf0c342ab45227806b0cab3d",
+          "bytes": 69645
+        },
+        {
+          "original_path": "JavaScript.png",
+          "path": "JavaScript.png",
+          "git_blob": "971e5c7e8cc9d83800101942accdeeb7e68354b1",
+          "bytes": 469429
+        },
+        {
+          "original_path": "LinkedIn C# assessment.png",
+          "path": "LinkedIn C# assessment.png",
+          "git_blob": "0aa87f5f20aad0879f42b6c36876b47c3afe43c0",
+          "bytes": 305293
+        },
+        {
+          "original_path": "PythonExercise.png",
+          "path": "PythonExercise.png",
+          "git_blob": "cb7363bdf7f515601f0e87343732edb78274c5a3",
+          "bytes": 769521
+        },
+        {
+          "original_path": "Python_score.png",
+          "path": "Python_score.png",
+          "git_blob": "a942fe94123bc5733809a444561cf7f98f86c9d3",
+          "bytes": 622247
+        },
+        {
+          "original_path": "README.md",
+          "path": "original-readme.txt",
+          "git_blob": "a23528615b534acd19f93e6fccfa17606fb2f4d3",
+          "bytes": 400
+        },
+        {
+          "original_path": "SQLquiz.png",
+          "path": "SQLquiz.png",
+          "git_blob": "9ee50ba0887010b9075a9d91e4412b7788493384",
+          "bytes": 632060
+        },
+        {
+          "original_path": "codeacademy.png",
+          "path": "codeacademy.png",
+          "git_blob": "363e5cd9c548d3c83f6db2589f8b144330a6b64e",
+          "bytes": 314781
+        },
+        {
+          "original_path": "cpp-w3schools-quiz.png",
+          "path": "cpp-w3schools-quiz.png",
+          "git_blob": "f9e1a87de6321b19df33b385f6701c0c18337255",
+          "bytes": 786641
+        },
+        {
+          "original_path": "cpp-w3schools-test.png",
+          "path": "cpp-w3schools-test.png",
+          "git_blob": "ca3f4c2062ded44bc98f0ed10f93c46f555a04e2",
+          "bytes": 613351
+        },
+        {
+          "original_path": "cs-w3schools-quiz.png",
+          "path": "cs-w3schools-quiz.png",
+          "git_blob": "daffd2b4874263826bc1259d1951462ebfdd8430",
+          "bytes": 420380
+        },
+        {
+          "original_path": "cs-w3schools-test.png",
+          "path": "cs-w3schools-test.png",
+          "git_blob": "bdabed236a0acd85084b48a1226f1fb22be61759",
+          "bytes": 674149
+        },
+        {
+          "original_path": "python-w3schools-quiz.png",
+          "path": "python-w3schools-quiz.png",
+          "git_blob": "4d01f9881c1b616dc1e2b5f21e5f19150c02ed42",
+          "bytes": 1097132
+        },
+        {
+          "original_path": "python-w3schools-test.png",
+          "path": "python-w3schools-test.png",
+          "git_blob": "0119bcc734decdb3ce5696395097d72b0e4d1e87",
+          "bytes": 501298
+        },
+        {
+          "original_path": "sql-w3schools-quiz.png",
+          "path": "sql-w3schools-quiz.png",
+          "git_blob": "dd99462c938838246aca9cbda36c130411e45cae",
+          "bytes": 663160
+        },
+        {
+          "original_path": "sql-w3schools-test.png",
+          "path": "sql-w3schools-test.png",
+          "git_blob": "aacf07e805ce9cba5f39e1b929d7111323b8c491",
+          "bytes": 359729
+        }
+      ]
+    },
+    {
+      "folder": "python-certificates",
+      "original_repository": "artemponomarevjetski/python-certificates",
+      "branch": "main",
+      "commit": "8fb38b72aeb966f20b07198a9ac6341c9f7fdc90",
+      "files": [
+        {
+          "original_path": "CertificateOfCompletion_Get Ready for Your Coding Interview.pdf",
+          "path": "CertificateOfCompletion_Get Ready for Your Coding Interview.pdf",
+          "git_blob": "e19c0339ee41e8fca283c024e7162706ddcc9eb5",
+          "bytes": 222139
+        },
+        {
+          "original_path": "CertificateOfCompletion_Python Code Challenges .pdf",
+          "path": "CertificateOfCompletion_Python Code Challenges .pdf",
+          "git_blob": "51edd60f801542194477dadb2d524df47bc4d27e",
+          "bytes": 221737
+        },
+        {
+          "original_path": "CertificateOfCompletion_Python Data Structures  Trees.pdf",
+          "path": "CertificateOfCompletion_Python Data Structures  Trees.pdf",
+          "git_blob": "78862e7cc4ddb395c17e483b22b3c0afa6e5ca05",
+          "bytes": 222040
+        },
+        {
+          "original_path": "CertificateOfCompletion_Python ObjectOriented Programming.pdf",
+          "path": "CertificateOfCompletion_Python ObjectOriented Programming.pdf",
+          "git_blob": "f53cdd0ce026b257014cf14ac38eab030ab13938",
+          "bytes": 222198
+        },
+        {
+          "original_path": "README.md",
+          "path": "original-readme.txt",
+          "git_blob": "6783208eea65af287abefa19f32a41b4ddddd24b",
+          "bytes": 224
+        }
+      ]
+    },
+    {
+      "folder": "python-java-hackerrank",
+      "original_repository": "artemponomarevjetski/python-java-hackerrank",
+      "branch": "master",
+      "commit": "dee05d71e0888eaea578a95a2d965a9e1ea16f25",
+      "files": [
+        {
+          "original_path": "README.md",
+          "path": "original-readme.txt",
+          "git_blob": "88a3259d7178c6f59730419d1421514e08b576ea",
+          "bytes": 56
+        },
+        {
+          "original_path": "SQLHackerRank.pdf",
+          "path": "SQLHackerRank.pdf",
+          "git_blob": "9088235a81c780db781ea4d94df6b8f56e2afacf",
+          "bytes": 3467814
+        },
+        {
+          "original_path": "badges.png",
+          "path": "badges.png",
+          "git_blob": "705334dadf5a1ff218a3392b686976e3a45f95bc",
+          "bytes": 523854
+        },
+        {
+          "original_path": "badges1.png",
+          "path": "badges1.png",
+          "git_blob": "94711b0401f462c07de71f0caae63bd0ec108a98",
+          "bytes": 675542
+        },
+        {
+          "original_path": "hackerrank-problem-solving-certificate.pdf",
+          "path": "hackerrank-problem-solving-certificate.pdf",
+          "git_blob": "6faf0c83b419e11c9ad16d2365b0db2162b69401",
+          "bytes": 3467465
+        },
+        {
+          "original_path": "hackerrank-python-basic-certificate.pdf",
+          "path": "hackerrank-python-basic-certificate.pdf",
+          "git_blob": "e7bb9188b0d48b5da9d6a51626b92189054b1288",
+          "bytes": 4399909
+        },
+        {
+          "original_path": "hackerrank-test-1.py",
+          "path": "hackerrank-test-1.py",
+          "git_blob": "c1c8ca08dd90cb8fa4aacf20d10dc01bb9ed5a0b",
+          "bytes": 1275
+        },
+        {
+          "original_path": "hackerrank_test.py",
+          "path": "hackerrank_test.py",
+          "git_blob": "82280b2b652458840b51f3541d3f411dfdfdffac",
+          "bytes": 1707
+        },
+        {
+          "original_path": "problem-solving-cert.png",
+          "path": "problem-solving-cert.png",
+          "git_blob": "93ea0d7d73bf1619375f8ab4ecab0926f9467c8f",
+          "bytes": 3597625
+        },
+        {
+          "original_path": "test.py",
+          "path": "test.py",
+          "git_blob": "2ef4b13c827f198b17dfb6a08289c3b17d564dde",
+          "bytes": 362
+        },
+        {
+          "original_path": "untitled0.py",
+          "path": "untitled0.py",
+          "git_blob": "9349df4d3f63a502e3b9955b92c2f3b80a7d96e8",
+          "bytes": 1372
+        },
+        {
+          "original_path": "untitled2.py",
+          "path": "untitled2.py",
+          "git_blob": "a2d14187bd1246335110067f8b37c6aec337e5b7",
+          "bytes": 758
+        },
+        {
+          "original_path": "untitled3.py",
+          "path": "untitled3.py",
+          "git_blob": "2cedf249a883a2794828e2ffa956626f2ba2b208",
+          "bytes": 349
+        },
+        {
+          "original_path": "untitled4.py",
+          "path": "untitled4.py",
+          "git_blob": "289ab31e608b54448448d28d8da807117c9a351e",
+          "bytes": 535
+        },
+        {
+          "original_path": "untitled5.py",
+          "path": "untitled5.py",
+          "git_blob": "8d60751cb8e74a1fb436565233ad4f4498e0a40b",
+          "bytes": 1915
+        },
+        {
+          "original_path": "untitled8.py",
+          "path": "untitled8.py",
+          "git_blob": "f215cb2ccbb4e462b18229c5113ec5acb4de96f3",
+          "bytes": 706
+        },
+        {
+          "original_path": "verified-skills-cert.png",
+          "path": "verified-skills-cert.png",
+          "git_blob": "9d9d44f0c4cf1a275a11b96f5eff7df5fdbf5aca",
+          "bytes": 482276
+        }
+      ]
+    }
+  ]
+}
