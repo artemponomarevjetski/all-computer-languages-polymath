@@ -87,6 +87,7 @@
 - [Amazon Virtual Private Cloud (Amazon VPC) Playground](Amazon%20Virtual%20Private%20Cloud%20%28Amazon%20VPC%29%20Playground.png) · PNG
 - [Fundamentals of Amazon MSK Amazon managed streaming for Apache Kafka](fundamentals-of-amazon-msk-amazon-managed-streaming-for-apache-kafka.png) · PNG
 - [Kubernetes pod design for application developers](kubernetes-pod-design-for-application-developers.png) · PNG
+- [Kubernetes Pod Design for Application Developers: Jobs and CronJobs](kubernetes-pod-design-jobs-and-cronjobs.png) · QA lab completion screenshot
 
 ## Azure and Databricks
 
